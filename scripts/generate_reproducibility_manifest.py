@@ -231,15 +231,15 @@ def main() -> None:
     # Note: per-repo uncommitted-file ("dirty") counts are intentionally excluded
     # from the published table -- they vary by working tree and read as if the
     # build came from an uncommitted state. They remain in reproducibility_snapshot.json.
+    results_repo_head = os.environ.get("RESULTS_REPO_HEAD", "")
     snapshot_rows = [
-        {"item": "Paper git HEAD", "value": snapshot["paper_git_head"][:12]},
-        {"item": "Experiment git HEAD", "value": snapshot["experiment_git_head"][:12]},
-        {"item": "Manifest rows", "value": snapshot["manifest_rows"]},
-        {"item": "Manifest SHA-256", "value": snapshot["manifest_sha256"][:16]},
+        {"item": "Manuscript git HEAD", "value": snapshot["paper_git_head"][:12]},
+        {"item": "Results repository HEAD", "value": results_repo_head[:12] or "(set at release)"},
+        {"item": "Artifact manifest SHA-256", "value": snapshot["manifest_sha256"][:16]},
     ]
     write_table(
         "generated_reproducibility_snapshot.tex",
-        "Reproducibility snapshot for the manuscript build: the paper and experiment commit hashes and the SHA-256 over the artifact manifest used to generate the tables and figures.",
+        "Reproducibility snapshot for the manuscript build: the manuscript commit hash, the public results-repository commit hash, and the SHA-256 over the released artifact manifest used to generate the tables and figures.",
         "tab:generated_reproducibility_snapshot",
         [("item", "Item", 0), ("value", "Value", 0)],
         snapshot_rows,
