@@ -14,6 +14,7 @@ fixed artifacts in `data/`.
 ## Repository layout
 
 ```
+prompts/            The exact prompt texts (general system prompt + SMC/ICT extension)
 data/
   experiments/      Per-run archived artifacts (the experiment outputs)
   derived/          Aggregated CSVs derived from the per-run artifacts
@@ -22,6 +23,14 @@ notebooks/          The original per-step analysis notebooks
 tables/             Generated LaTeX tables used in the paper
 figures/            Generated figures used in the paper
 ```
+
+### `prompts/` — exact prompt texts
+
+`system_prompt.txt` is the general system prompt shared by all experiments;
+`smc_ict_extension.txt` is the Smart Money Concept / ICT extension. The two
+prompt-style conditions are **SMC-augmented** (`system_prompt.txt` +
+`smc_ict_extension.txt`) and **Baseline** (`system_prompt.txt` only); they differ
+only by the presence of the extension. See `prompts/README.md`.
 
 ### `data/experiments/` — per-run artifacts
 
