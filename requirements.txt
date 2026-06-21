@@ -3,3 +3,10 @@ pandas
 numpy
 scipy
 matplotlib
+
+# Additional dependencies for scripts/setup_scanner.py (live setup scan/labelling).
+# ccxt fetches KuCoin OHLCV; TA-Lib provides the indicators used by the rules.
+# NOTE: TA-Lib requires the underlying C library to be installed first
+# (see https://github.com/TA-Lib/ta-lib-python#installation).
+ccxt
+TA-Lib

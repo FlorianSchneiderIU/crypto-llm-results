@@ -357,6 +357,16 @@ def build_figure(histories: pd.DataFrame) -> None:
 def main() -> None:
     gen.ensure_dirs()
     histories, turns = collect_feedback_histories()
+    # The prompt-style and setup-conditioned families restrict the reported
+    # comparison to GPT-5.5 (the prompt-style Baseline reused a multi-model run
+    # batch; the setup families ran only partial coverage for other models).
+    # Exclude those auxiliary non-GPT-5.5 runs from the feedback diagnostics too,
+    # so the per-experiment counts match the experiment inventory.
+    if not histories.empty:
+        gpt55_only = histories["experiment"].isin(["step3_2", "step2_2_1"]) & (
+            histories["model_label"] != "GPT-5.5"
+        )
+        histories = histories[~gpt55_only].reset_index(drop=True)
     histories = gen.dataframe_for_export(histories)
     turns = gen.dataframe_for_export(turns)
 

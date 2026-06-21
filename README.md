@@ -83,8 +83,28 @@ python scripts/generate_feedback_history_artifacts.py    # validation-feedback t
 python scripts/generate_methodology_diagrams.py          # schematic diagrams
 ```
 
-Outputs are written into `tables/` and `figures/`. The scripts read only the fixed
-artifacts in `data/`; they do not call any exchange or model API.
+Outputs are written into `tables/` and `figures/`. The scripts above read only the
+fixed artifacts in `data/`; they do not call any exchange or model API.
+
+## Setup scanner (`scripts/setup_scanner.py`)
+
+The setup-conditioned cases (`data/experiments/3.1_Schritt_2.2.1/`) were selected
+and labelled by a deterministic scanner, released here in full. Unlike the analysis
+scripts, it fetches **live** KuCoin OHLCV via `ccxt` and applies fixed
+context→location→trigger rules for the three classes — `setup_A` (trend pullback),
+`setup_B` (breakout), `setup_C` (mean reversion), each long/short — to reproduce the
+labels. The exact rules and thresholds are documented in the paper appendix.
+
+```bash
+python scripts/setup_scanner.py --pairs BTC/USDT ETH/USDT DOGE/USDT XRP/USDT \
+    --timeframes 4h --start <unix_start> --end <unix_end>
+```
+
+It requires `ccxt` and `TA-Lib` (see `requirements.txt`; TA-Lib needs its C library
+installed first). The scanning/labelling logic is self-contained; the optional
+`--create-test-cases` step materialises prompts/charts via the project's private
+test-case tooling, which is **not** part of this repository (the import is lazy, so
+scanning and label reproduction work without it).
 
 ## What cannot be regenerated here (and why)
 
