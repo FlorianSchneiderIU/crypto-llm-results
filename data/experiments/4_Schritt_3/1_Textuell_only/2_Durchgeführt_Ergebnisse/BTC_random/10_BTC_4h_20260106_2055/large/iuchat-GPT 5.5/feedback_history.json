@@ -1,0 +1,31 @@
+[
+  {
+    "attempt": 1,
+    "response": "## Thought summary\n\nBTC/USDT 4h structure is bullish after the latest aggressive reclaim. Price is trading above SMA25, SMA50, SMA200 and the short EMA stack is aligned bullishly with EMA5 above EMA12 above EMA26 above EMA50. The 16:00 candle swept down into the 91.3k area, close to the 38.2% Fibonacci retracement at 91753.9, then the latest 20:00 candle fully reclaimed the prior breakdown zone with a bullish engulfing / marubozu-type close at 93748.\n\nThe important technical shift is the reclaim of the Fibonacci 23.6% level at 92917.36 and the prior pivot-high area around 93384. This turns the 92900-93400 region into immediate support for a continuation long. Momentum is supportive but not perfect: RSI recovered sharply from 35.4 to 58.0 on RSI6, while MACD remains above zero but below signal, so this is a bullish reclaim trade rather than a fully clean momentum breakout.\n\nThe main resistance is the recent swing high at 94798. A first take-profit is placed just below/around that resistance. If BTC breaks through, continuation targets are set at 95950 and 97500. Stop loss is placed below the sweep low and below the 38.2% Fib reclaim zone, at 91220, because a move back below that level would invalidate the bullish reclaim structure.\n\nEntry is around current price with one DCA at the 23.6% Fib / support retest area. Conviction is moderate-high but not maximum due to proximity to the 94798 resistance and still-negative MACD histogram, so amount is 1.86%.\n\n## Signal\n\n```\n/place MT\nCoin: #BTC/USDT\nLeverage: -1\nDirection: LONG\nEntry: 1) 93748 2) 92920\nTarget: 1) 94780/40% 2) 95950/35% 3) 97500/25%\nTrigger-BE-Target: 1\nMoving-Stop-Loss: 0\nSL: 91220\nAmount: 1.86%\nConfirmation: 0\nForce Open: 0\nConviction: 0.62\n```",
+    "signal": "MT\nCoin: #BTC/USDT\nLeverage: -1\nDirection: LONG\nEntry: 1) 93748 2) 92920\nTarget: 1) 94780/40% 2) 95950/35% 3) 97500/25%\nTrigger-BE-Target: 1\nMoving-Stop-Loss: 0\nSL: 91220\nAmount: 1.86%\nConfirmation: 0\nForce Open: 0\nConviction: 0.62\n```",
+    "validation": {
+      "signal": "Coin: BTC/USDT\nLeverage: 48x\nDirection: long\nEntry: [93748.0, 92920.0]\nTargets: [(94780.0, 40.0), (95950.0, 35.0), (97500.0, 25.0)]\nStop loss: 91220.0\nPosition Size: 1.86%\n",
+      "overall_score_pct": 83.3,
+      "overall_rating": "EXCELLENT",
+      "trade_direction": "LONG",
+      "stop_loss": "⚠️ STOP_LOSS: Stop loss quite tight (2.26%) - consider market volatility\n",
+      "stop_loss_score": 0.5,
+      "distance_pct": 2.26,
+      "entries": "✅ ENTRIES: Good entry spacing (max 0.9% gap)\n",
+      "entries_score": 1,
+      "max_gap_pct": 0.89,
+      "targets": "✅ TARGETS: Complete target allocation (100.0%)\n",
+      "targets_score": 1,
+      "total_allocation": 100.0,
+      "target_count": 3,
+      "progression_ok": 1,
+      "avg_entry": 93334.0,
+      "stop_loss_risk_pct": 2.26,
+      "account_risk_pct": 2.02,
+      "weighted_risk_reward": 1.2,
+      "risk_reward_analysis": "  Target 94780.0: 1.55% gain, 0.68:1 R/R (40.0% allocation)\n  Target 95950.0: 2.8% gain, 1.24:1 R/R (35.0% allocation)\n  Target 97500.0: 4.46% gain, 1.97:1 R/R (25.0% allocation)\n",
+      "recommendations": "• Signal shows good risk management and logic\n• Moderate account risk (2.0%) - acceptable for experienced traders\n"
+    },
+    "score": 83.3
+  }
+]

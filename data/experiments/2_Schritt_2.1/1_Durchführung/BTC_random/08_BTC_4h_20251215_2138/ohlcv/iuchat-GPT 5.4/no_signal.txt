@@ -1,0 +1,2 @@
+/no_signal MT
+Reason: 4h structure is in a high-momentum breakdown with fresh lower lows, rising sell volume, and no confirmed reversal base; short is late into support and long is countertrend without confirmation

@@ -1,0 +1,2 @@
+/no_signal MT
+Reason: 4h structure is still bullish, but price is pulling back from fresh local highs into no clean high-R support retest yet, so current location is mid-correction with poor long entry and no confirmed short reversal edge

@@ -1,0 +1,2 @@
+/no_signal MT
+Reason: 4h structure is range-bound with weak bearish tilt, price sits mid-support after breakdown from 2.49-2.52 and current location offers poor R:R for both long and short without confirmation

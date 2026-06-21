@@ -1,0 +1,31 @@
+[
+  {
+    "attempt": 1,
+    "response": "## Reasoning\n\nDOGE/USDT shows a short-term bullish reversal setup on the 4h chart after a strong rejection from the 0.0908 support area. The latest 4h candle closed at 0.09566 after sweeping down to 0.09080 and pushing back above EMA5, EMA12, EMA26, EMA50, SMA25 and SMA50. That is a meaningful intraday reclaim.\n\nThe bullish case is supported by the high-volume rejection candle, RSI recovery, and MACD histogram flipping positive again. RSI12 is back above neutral at 56.09, while RSI6 is strong at 65.65, showing short-term momentum. OBV also shows a sharp rebound from the recent lows, suggesting accumulation after the liquidity sweep.\n\nHowever, price is still below SMA200 at 0.10009 and is approaching the Fib 50% resistance at 0.096955. Because the current price is already close to resistance, I prefer a pullback long rather than a market chase. The best entries are around the Fib 61.8% reclaim zone and EMA cluster, with invalidation below the latest rejection low.\n\n## Thought summary\n\nDOGE/USDT 4h is attempting a bullish reversal after a strong support rejection from 0.0908. The last candle reclaimed the 0.09478 Fib 61.8% level and closed above the EMA cluster, which is bullish for the short-term structure. Volume expanded strongly on the rejection candle, confirming buyer activity around the 0.09 support region.\n\nThe broader trend is still not fully bullish because price remains below the SMA200 near 0.10009, so this is not a high-conviction breakout long. The trade idea is a pullback long into reclaimed support rather than buying directly into resistance. Entry 1 is placed near the Fib 61.8% level at 0.09478, and Entry 2 is around the EMA12/EMA26 support cluster near 0.09325.\n\nTargets are based on nearby resistance levels: Fib 50% at 0.096955, pivot resistance at 0.09786, Fib 38.2% at 0.09913, and the stronger Fib 23.6% / SMA200 region near 0.10182. Stop loss is below the latest bullish rejection low, because losing 0.0908 would invalidate the support-reclaim thesis.\n\n## Signal\n\n```\n/place MT\nCoin: #DOGE/USDT\nLeverage: -1\nDirection: LONG\nEntry: 1) 0.09478 2) 0.09325\nTarget: 1) 0.09695/30% 2) 0.09913/30% 3) 0.10182/25% 4) 0.10429/15%\nTrigger-BE-Target: 1\nMoving-Stop-Loss: 0\nSL: 0.09035\nAmount: 1.86%\nConfirmation: 0\nForce Open: 0\nConviction: 0.62\n```",
+    "signal": "MT\nCoin: #DOGE/USDT\nLeverage: -1\nDirection: LONG\nEntry: 1) 0.09478 2) 0.09325\nTarget: 1) 0.09695/30% 2) 0.09913/30% 3) 0.10182/25% 4) 0.10429/15%\nTrigger-BE-Target: 1\nMoving-Stop-Loss: 0\nSL: 0.09035\nAmount: 1.86%\nConfirmation: 0\nForce Open: 0\nConviction: 0.62\n```",
+    "validation": {
+      "signal": "Coin: DOGE/USDT\nLeverage: 28x\nDirection: long\nEntry: [0.09478, 0.09325]\nTargets: [(0.09695, 30.0), (0.09913, 30.0), (0.10182, 25.0), (0.10429, 15.0)]\nStop loss: 0.09035\nPosition Size: 1.86%\n",
+      "overall_score_pct": 100.0,
+      "overall_rating": "EXCELLENT",
+      "trade_direction": "LONG",
+      "stop_loss": "✅ STOP_LOSS: Stop loss distance reasonable (3.90%)\n",
+      "stop_loss_score": 1,
+      "distance_pct": 3.9,
+      "entries": "✅ ENTRIES: Good entry spacing (max 1.6% gap)\n",
+      "entries_score": 1,
+      "max_gap_pct": 1.64,
+      "targets": "✅ TARGETS: Complete target allocation (100.0%)\n",
+      "targets_score": 1,
+      "total_allocation": 100.0,
+      "target_count": 4,
+      "progression_ok": 1,
+      "avg_entry": 0.09,
+      "stop_loss_risk_pct": 3.9,
+      "account_risk_pct": 2.03,
+      "weighted_risk_reward": 1.61,
+      "risk_reward_analysis": "  Target 0.09695: 3.12% gain, 0.8:1 R/R (30.0% allocation)\n  Target 0.09913: 5.44% gain, 1.4:1 R/R (30.0% allocation)\n  Target 0.10182: 8.3% gain, 2.13:1 R/R (25.0% allocation)\n  Target 0.10429: 10.93% gain, 2.8:1 R/R (15.0% allocation)\n",
+      "recommendations": "• Signal shows good risk management and logic\n• Moderate account risk (2.0%) - acceptable for experienced traders\n"
+    },
+    "score": 100.0
+  }
+]

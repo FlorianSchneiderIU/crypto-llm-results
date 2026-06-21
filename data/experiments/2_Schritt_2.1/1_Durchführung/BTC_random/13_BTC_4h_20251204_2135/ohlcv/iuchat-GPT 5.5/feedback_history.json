@@ -1,0 +1,31 @@
+[
+  {
+    "attempt": 1,
+    "response": "## Thought summary\n\nBTC/USDT is pulling back after the strong 4h impulse from the 83,827 swing low into the 94,152.7 swing high. The current price is trading around 92,077.9, which is directly inside the prior 4h support/retest area around 91,700 to 92,000. The latest candles show selling pressure from the 93,500 to 94,150 resistance zone, but the market has not yet broken down structurally below the key 90,887 wick low.\n\nThe important observation is that price reclaimed the 91,700 to 92,000 area after the sharp 4h downside wick to 90,887. That makes this a support-retest continuation setup rather than a clean short continuation. The trade idea is a long from current support, with additional entries lower into the support pocket. The invalidation is a clean loss of the 90,887 low, so the stop is placed slightly below that level at 90,650.\n\nTargets are placed at the immediate local resistance around 92,700, then the prior supply area around 93,450, followed by the recent swing high region around 94,150. Because this is a support bounce after a short-term pullback, conviction is moderate rather than high.\n\nEntry: 92,077.9 / 91,680 / 91,120\nTargets: 92,700 / 93,450 / 94,150 / 95,000\nStop loss: 90,650\nConviction: 0.62\nAmount: 1.86%\n\n## Signal\n\n```\n/place MT\nCoin: #BTC/USDT\nLeverage: -1\nDirection: LONG\nEntry: 1) 92077.9 2) 91680 3) 91120\nTarget: 1) 92700/35% 2) 93450/30% 3) 94150/25% 4) 95000/10%\nTrigger-BE-Target: 1\nMoving-Stop-Loss: 0\nSL: 90650\nAmount: 1.86%\nConfirmation: 0\nForce Open: 0\nConviction: 0.62\n```",
+    "signal": "MT\nCoin: #BTC/USDT\nLeverage: -1\nDirection: LONG\nEntry: 1) 92077.9 2) 91680 3) 91120\nTarget: 1) 92700/35% 2) 93450/30% 3) 94150/25% 4) 95000/10%\nTrigger-BE-Target: 1\nMoving-Stop-Loss: 0\nSL: 90650\nAmount: 1.86%\nConfirmation: 0\nForce Open: 0\nConviction: 0.62\n```",
+    "validation": {
+      "signal": "Coin: BTC/USDT\nLeverage: 110x\nDirection: long\nEntry: [92077.9, 91680.0, 91120.0]\nTargets: [(92700.0, 35.0), (93450.0, 30.0), (94150.0, 25.0), (95000.0, 10.0)]\nStop loss: 90650.0\nPosition Size: 1.86%\n",
+      "overall_score_pct": 83.3,
+      "overall_rating": "EXCELLENT",
+      "trade_direction": "LONG",
+      "stop_loss": "⚠️ STOP_LOSS: Stop loss quite tight (1.07%) - consider market volatility\n",
+      "stop_loss_score": 0.5,
+      "distance_pct": 1.07,
+      "entries": "✅ ENTRIES: Good entry spacing (max 0.6% gap)\n",
+      "entries_score": 1,
+      "max_gap_pct": 0.61,
+      "targets": "✅ TARGETS: Complete target allocation (100.0%)\n",
+      "targets_score": 1,
+      "total_allocation": 100.0,
+      "target_count": 4,
+      "progression_ok": 1,
+      "avg_entry": 91625.97,
+      "stop_loss_risk_pct": 1.07,
+      "account_risk_pct": 2.18,
+      "weighted_risk_reward": 1.94,
+      "risk_reward_analysis": "  Target 92700.0: 1.17% gain, 1.1:1 R/R (35.0% allocation)\n  Target 93450.0: 1.99% gain, 1.87:1 R/R (30.0% allocation)\n  Target 94150.0: 2.75% gain, 2.59:1 R/R (25.0% allocation)\n  Target 95000.0: 3.68% gain, 3.46:1 R/R (10.0% allocation)\n",
+      "recommendations": "• Signal shows good risk management and logic\n• Moderate account risk (2.2%) - acceptable for experienced traders\n"
+    },
+    "score": 83.3
+  }
+]

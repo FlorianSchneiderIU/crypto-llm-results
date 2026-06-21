@@ -1,0 +1,2 @@
+/no_signal MT
+Reason: 4h structure remains bearish below declining SMA/EMA resistance, momentum has rolled over again with weak MACD and RSI sub-40, leaving no clear high-probability long or short entry at current price

@@ -1,0 +1,1 @@
+I'll analyze the BTC/USDT 4h data to develop a trading signal.

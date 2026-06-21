@@ -1,0 +1,2 @@
+/no_signal MT
+Reason: DOGE is bearish below all key 4h EMAs/SMAs, but current price is sitting directly on local support/lower-band area with RSI6 near oversold, making immediate short R:R vulnerable to a relief bounce and long countertrend unfavorable.

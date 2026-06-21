@@ -1,0 +1,2 @@
+/no_signal MT
+Reason: 4h structure is range-bound inside heavy resistance near 2.03-2.06 and support near 1.97-1.99, with mixed momentum and no favorable asymmetric breakout or mean-reversion entry at current price

@@ -1,0 +1,31 @@
+[
+  {
+    "attempt": 1,
+    "response": "## Thought summary\n\nBTC/USDT 4h is in a confirmed bearish continuation phase after the high-volume breakdown through 86081.8 support. Price is trading far below SMA25, SMA50, SMA200 and below EMA5/EMA12/EMA26/EMA50, so the higher-timeframe trend remains bearish despite the short-term oversold bounce.\n\nThe latest 4h RSI readings are oversold, and the recent doji/harami signals suggest a possible relief bounce, but not a confirmed reversal. MACD is still deeply negative and below signal, while OBV and volume structure show distribution after the breakdown. This makes a direct long unattractive; the better R setup is to short a pullback into supply.\n\nThe key resistance zone is the bearish order block starting around 83383, with the 78.6 Fib near 83293 and the 61.8 Fib near 84989. I want to sell into that retracement area instead of chasing the low. Invalidation is above the 61.8 Fib and below the prior broken 86081 support, with SL at 85880. Targets are set toward the current breakdown low region and downside continuation levels.\n\n## Signal\n\n```\n/place MT\nCoin: #BTC/USDT\nLeverage: -1\nDirection: SHORT\nEntry: 1) 83880.0 2) 84620.0 3) 85120.0\nTarget: 1) 82800.0/25% 2) 81600.0/35% 3) 81150.0/25% 4) 80050.0/15%\nTrigger-BE-Target: 1\nMoving-Stop-Loss: 0\nSL: 85880.0\nAmount: 1.95%\nConfirmation: 0\nForce Open: 0\nConviction: 0.65\n```",
+    "signal": "MT\nCoin: #BTC/USDT\nLeverage: -1\nDirection: SHORT\nEntry: 1) 83880.0 2) 84620.0 3) 85120.0\nTarget: 1) 82800.0/25% 2) 81600.0/35% 3) 81150.0/25% 4) 80050.0/15%\nTrigger-BE-Target: 1\nMoving-Stop-Loss: 0\nSL: 85880.0\nAmount: 1.95%\nConfirmation: 0\nForce Open: 0\nConviction: 0.65\n```",
+    "validation": {
+      "signal": "Coin: BTC/USDT\nLeverage: 75x\nDirection: short\nEntry: [83880.0, 84620.0, 85120.0]\nTargets: [(82800.0, 25.0), (81600.0, 35.0), (81150.0, 25.0), (80050.0, 15.0)]\nStop loss: 85880.0\nPosition Size: 1.95%\n",
+      "overall_score_pct": 83.3,
+      "overall_rating": "EXCELLENT",
+      "trade_direction": "SHORT",
+      "stop_loss": "⚠️ STOP_LOSS: Stop loss quite tight (1.59%) - consider market volatility\n",
+      "stop_loss_score": 0.5,
+      "distance_pct": 1.59,
+      "entries": "✅ ENTRIES: Good entry spacing (max 0.9% gap)\n",
+      "entries_score": 1,
+      "max_gap_pct": 0.88,
+      "targets": "✅ TARGETS: Complete target allocation (100.0%)\n",
+      "targets_score": 1,
+      "total_allocation": 100.0,
+      "target_count": 4,
+      "progression_ok": 1,
+      "avg_entry": 84540.0,
+      "stop_loss_risk_pct": 1.59,
+      "account_risk_pct": 2.32,
+      "weighted_risk_reward": 2.23,
+      "risk_reward_analysis": "  Target 82800.0: 2.06% gain, 1.3:1 R/R (25.0% allocation)\n  Target 81600.0: 3.48% gain, 2.19:1 R/R (35.0% allocation)\n  Target 81150.0: 4.01% gain, 2.53:1 R/R (25.0% allocation)\n  Target 80050.0: 5.31% gain, 3.35:1 R/R (15.0% allocation)\n",
+      "recommendations": "• Signal shows good risk management and logic\n• Moderate account risk (2.3%) - acceptable for experienced traders\n"
+    },
+    "score": 83.3
+  }
+]

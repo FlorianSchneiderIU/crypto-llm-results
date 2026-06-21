@@ -1,0 +1,2 @@
+/no_signal MT
+Reason: 4h structure is range-bound with weakening momentum; price sits near mid-range support/resistance congestion, MACD is bearishly crossed with expanding negative histogram, and risk-reward is not favorable for a confirmation-free setup

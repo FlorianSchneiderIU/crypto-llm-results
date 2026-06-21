@@ -1,0 +1,2 @@
+/no_signal MT
+Reason: 4h structure is range-bound and indecisive at 2020 support with weak bearish momentum but no clean trend continuation or reversal edge, so risk-reward is unfavorable without further confirmation

@@ -1,0 +1,41 @@
+[
+  {
+    "attempt": 1,
+    "response": "## Thought summary\n\nETH/USDT 4h structure is bearish-to-neutral after the high-volume rejection candle from the 2140-2160 area down to 2056. The following candles failed to reclaim the 2075-2092 resistance band, which now acts as the key supply zone. The latest candle closed back near 2057 after another rejection around 2074, showing weak continuation on the bounce.\n\nI prefer a short continuation setup from current price with one DCA into the 2072.50 retest area. The invalidation is above 2092, so the stop is placed at 2094.50. Downside targets are placed at the recent reaction/support zones: 2033.20, 2016.80, 1984.40, and 1942.00. This gives a favorable reward profile if the market continues rejecting the breakdown retest.\n\n## Signal\n\n```\n/place MT\nCoin: #ETH/USDT\nLeverage: -1\nDirection: SHORT\nEntry: 1) 2057.18 2) 2072.50\nTarget: 1) 2033.20/30% 2) 2016.80/30% 3) 1984.40/25% 4) 1942.00/15%\nTrigger-BE-Target: 1\nMoving-Stop-Loss: 0\nSL: 2094.50\nConfirmation: 0\nForce Open: 0\nConviction: 0.62\n```",
+    "signal": "MT\nCoin: #ETH/USDT\nLeverage: -1\nDirection: SHORT\nEntry: 1) 2057.18 2) 2072.50\nTarget: 1) 2033.20/30% 2) 2016.80/30% 3) 1984.40/25% 4) 1942.00/15%\nTrigger-BE-Target: 1\nMoving-Stop-Loss: 0\nSL: 2094.50\nConfirmation: 0\nForce Open: 0\nConviction: 0.62\n```",
+    "validation": {
+      "error": "'ManualTradeParser' object has no attribute 'amount'"
+    },
+    "feedback": "The previous trading signal failed the automated validation.\nOverall score: 0.0% (minimum required: 75.0%).\nPrevious signal:\nMT\nCoin: #ETH/USDT\nLeverage: -1\nDirection: SHORT\nEntry: 1) 2057.18 2) 2072.50\nTarget: 1) 2033.20/30% 2) 2016.80/30% 3) 1984.40/25% 4) 1942.00/15%\nTrigger-BE-Target: 1\nMoving-Stop-Loss: 0\nSL: 2094.50\nConfirmation: 0\nForce Open: 0\nConviction: 0.62\n```\nValidator error: 'ManualTradeParser' object has no attribute 'amount'\nPlease revise the signal so that it satisfies the recommendations and provide the updated signal in the exact format starting with `/place MT`.",
+    "score": 0.0
+  },
+  {
+    "attempt": 2,
+    "response": "## Thought summary\n\nETH/USDT 4h structure is bearish-to-neutral after the high-volume rejection candle from the 2140-2160 area down to 2056. The following candles failed to reclaim the 2075-2092 resistance band, which now acts as the key supply zone. The latest candle closed back near 2057 after another rejection around 2074, showing weak continuation on the bounce.\n\nI prefer a short continuation setup from current price with one DCA into the 2072.50 retest area. The invalidation is above 2092, so the stop is placed at 2094.50. Downside targets are placed at the recent reaction/support zones: 2033.20, 2016.80, 1984.40, and 1942.00. This gives a favorable reward profile if the market continues rejecting the breakdown retest.\n\n## Signal\n\n```\n/place MT\nCoin: #ETH/USDT\nLeverage: -1\nDirection: SHORT\nEntry: 1) 2057.18 2) 2072.50\nTarget: 1) 2033.20/30% 2) 2016.80/30% 3) 1984.40/25% 4) 1942.00/15%\nTrigger-BE-Target: 1\nMoving-Stop-Loss: 0\nSL: 2094.50\nAmount: 1.86%\nConfirmation: 0\nForce Open: 0\nConviction: 0.62\n```",
+    "signal": "MT\nCoin: #ETH/USDT\nLeverage: -1\nDirection: SHORT\nEntry: 1) 2057.18 2) 2072.50\nTarget: 1) 2033.20/30% 2) 2016.80/30% 3) 1984.40/25% 4) 1942.00/15%\nTrigger-BE-Target: 1\nMoving-Stop-Loss: 0\nSL: 2094.50\nAmount: 1.86%\nConfirmation: 0\nForce Open: 0\nConviction: 0.62\n```",
+    "validation": {
+      "signal": "Coin: ETH/USDT\nLeverage: 80x\nDirection: short\nEntry: [2057.18, 2072.5]\nTargets: [(2033.2, 30.0), (2016.8, 30.0), (1984.4, 25.0), (1942.0, 15.0)]\nStop loss: 2094.5\nPosition Size: 1.86%\n",
+      "overall_score_pct": 83.3,
+      "overall_rating": "EXCELLENT",
+      "trade_direction": "SHORT",
+      "stop_loss": "⚠️ STOP_LOSS: Stop loss quite tight (1.44%) - consider market volatility\n",
+      "stop_loss_score": 0.5,
+      "distance_pct": 1.44,
+      "entries": "✅ ENTRIES: Good entry spacing (max 0.7% gap)\n",
+      "entries_score": 1,
+      "max_gap_pct": 0.74,
+      "targets": "✅ TARGETS: Complete target allocation (100.0%)\n",
+      "targets_score": 1,
+      "total_allocation": 100.0,
+      "target_count": 4,
+      "progression_ok": 1,
+      "avg_entry": 2064.84,
+      "stop_loss_risk_pct": 1.44,
+      "account_risk_pct": 2.14,
+      "weighted_risk_reward": 2.11,
+      "risk_reward_analysis": "  Target 2033.2: 1.53% gain, 1.07:1 R/R (30.0% allocation)\n  Target 2016.8: 2.33% gain, 1.62:1 R/R (30.0% allocation)\n  Target 1984.4: 3.9% gain, 2.71:1 R/R (25.0% allocation)\n  Target 1942.0: 5.95% gain, 4.14:1 R/R (15.0% allocation)\n",
+      "recommendations": "• Signal shows good risk management and logic\n• Moderate account risk (2.1%) - acceptable for experienced traders\n"
+    },
+    "score": 83.3
+  }
+]

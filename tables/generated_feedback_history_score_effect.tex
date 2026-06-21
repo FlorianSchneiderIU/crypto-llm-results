@@ -1,0 +1,21 @@
+\begin{table*}[!t]
+\centering
+\small
+\caption{Paired validation-score changes for histories that used feedback. P-values compare final versus first validation score within the same run.}
+\label{tab:generated_feedback_history_score_effect}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lrrrrrrrrr}
+\hline
+\textbf{Experiment} & \textbf{Feedback histories} & \textbf{First score} & \textbf{Final score} & \textbf{Delta} & \textbf{Improved (\%)} & \textbf{Unchanged (\%)} & \textbf{Final $\geq$75 (\%)} & \textbf{Paired t p} & \textbf{Wilcoxon p} \\
+\hline
+Repeated-decision consistency & 20 & 33.4 & 76.7 & 43.3 & 50.0 & 50.0 & 50.0 & 0.0004 & 0.0020 \\
+Representation/model benchmark & 203 & 57.1 & 64.8 & 7.7 & 8.9 & 91.1 & 8.9 & 0.0000 & 0.0001 \\
+Setup-conditioned cases & 8 & 41.7 & 72.9 & 31.2 & 37.5 & 62.5 & 25.0 & 0.0847 & 0.2500 \\
+Modality ablation & 14 & 61.9 & 69.1 & 7.1 & 7.1 & 92.9 & 7.1 & 0.3356 & -- \\
+Prompt-style comparison & 69 & 54.4 & 63.1 & 8.7 & 10.1 & 89.9 & 10.1 & 0.0073 & 0.0156 \\
+Temporal robustness & 94 & 58.2 & 67.0 & 8.9 & 11.7 & 88.3 & 9.6 & 0.0011 & 0.0010 \\
+All feedback histories & 408 & 55.6 & 65.9 & 10.3 & 12.3 & 87.7 & 11.5 & 0.0000 & 0.0000 \\
+\hline
+\end{tabular}
+\end{adjustbox}
+\end{table*}

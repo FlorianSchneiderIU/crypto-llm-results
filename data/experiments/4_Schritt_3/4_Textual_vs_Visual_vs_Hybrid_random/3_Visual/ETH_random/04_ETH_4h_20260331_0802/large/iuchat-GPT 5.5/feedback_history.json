@@ -1,0 +1,31 @@
+[
+  {
+    "attempt": 1,
+    "response": "## Thought summary\n\nETH/USDT 4h is attempting a recovery after the sharp selloff into the 1,938–1,968 support zone. The recent structure shows a higher low around 2,028–2,030 after the bounce, while OBV has been rising and MACD has flipped bullish from deeply negative territory. RSI recovered from oversold and is now around neutral, which supports continuation but not an overextended long.\n\nPrice is currently consolidating below the 2,085–2,100 supply/PVG area. This is the first resistance and should be TP1. If ETH can reclaim that zone, the next logical upside levels are around 2,124 and the higher liquidity/resistance band near 2,175. The invalidation is a loss of the recent higher-low structure and the green demand zone, so the stop is placed below 2,000 at 1,992.\n\nThis is a moderate-conviction long continuation setup, not a high-conviction breakout, because price is still trading below larger 4h resistance and the broader chart remains choppy. The setup is favorable enough due to improving momentum, OBV accumulation, and a clean invalidation level.\n\n## Signal\n\n```\n/place MT\nCoin: #ETH/USDT\nLeverage: -1\nDirection: LONG\nEntry: 1) 2046 2) 2029\nTarget: 1) 2085/40% 2) 2124/30% 3) 2175/30%\nTrigger-BE-Target: 1\nMoving-Stop-Loss: 0\nSL: 1992\nAmount: 1.8%\nConfirmation: 0\nForce Open: 0\nConviction: 0.6\n```",
+    "signal": "MT\nCoin: #ETH/USDT\nLeverage: -1\nDirection: LONG\nEntry: 1) 2046 2) 2029\nTarget: 1) 2085/40% 2) 2124/30% 3) 2175/30%\nTrigger-BE-Target: 1\nMoving-Stop-Loss: 0\nSL: 1992\nAmount: 1.8%\nConfirmation: 0\nForce Open: 0\nConviction: 0.6\n```",
+    "validation": {
+      "signal": "Coin: ETH/USDT\nLeverage: 49x\nDirection: long\nEntry: [2046.0, 2029.0]\nTargets: [(2085.0, 40.0), (2124.0, 30.0), (2175.0, 30.0)]\nStop loss: 1992.0\nPosition Size: 1.8000000000000003%\n",
+      "overall_score_pct": 83.3,
+      "overall_rating": "EXCELLENT",
+      "trade_direction": "LONG",
+      "stop_loss": "⚠️ STOP_LOSS: Stop loss quite tight (2.23%) - consider market volatility\n",
+      "stop_loss_score": 0.5,
+      "distance_pct": 2.23,
+      "entries": "✅ ENTRIES: Good entry spacing (max 0.8% gap)\n",
+      "entries_score": 1,
+      "max_gap_pct": 0.84,
+      "targets": "✅ TARGETS: Complete target allocation (100.0%)\n",
+      "targets_score": 1,
+      "total_allocation": 100.0,
+      "target_count": 3,
+      "progression_ok": 1,
+      "avg_entry": 2037.5,
+      "stop_loss_risk_pct": 2.23,
+      "account_risk_pct": 1.97,
+      "weighted_risk_reward": 1.89,
+      "risk_reward_analysis": "  Target 2085.0: 2.33% gain, 1.04:1 R/R (40.0% allocation)\n  Target 2124.0: 4.25% gain, 1.9:1 R/R (30.0% allocation)\n  Target 2175.0: 6.75% gain, 3.02:1 R/R (30.0% allocation)\n",
+      "recommendations": "• Signal shows good risk management and logic\n• Conservative account risk (2.0%) - good risk management\n"
+    },
+    "score": 83.3
+  }
+]

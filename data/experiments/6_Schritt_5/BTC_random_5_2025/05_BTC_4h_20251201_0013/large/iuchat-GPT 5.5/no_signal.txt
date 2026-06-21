@@ -1,0 +1,2 @@
+/no_signal MT
+Reason: BTC swept 90.2k sell-side liquidity with strong 4h bearish displacement into the 85.8k-87.6k bullish OB, but there is no bullish MSS/rejection yet and shorting here is low in discount directly above 84.25k liquidity, so R/R and confirmation are not favorable.

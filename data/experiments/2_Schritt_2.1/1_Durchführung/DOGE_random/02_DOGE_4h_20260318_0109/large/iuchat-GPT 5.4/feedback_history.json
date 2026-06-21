@@ -1,0 +1,31 @@
+[
+  {
+    "attempt": 1,
+    "response": "## Thought summary\n\nDOGE on 4h is still trading in a broader recovery structure despite the short-term stall under 0.10446. Price is at 0.10116, holding above the 23.6% fib at 0.10110 almost exactly, which makes this level the immediate pivot. The higher timeframe trend context is constructive because price is above SMA25, SMA50 and SMA200, and the fast EMA stack remains above the slower averages. That keeps the market in bullish continuation territory rather than reversal territory.\n\nThe key issue is that momentum has cooled after the push into 0.10350-0.10446 resistance. MACD remains positive, but histogram has rolled slightly negative on the last bars, showing deceleration rather than a clean impulse breakout. RSI has reset from overbought into the low 60s on the last close, which is healthy for trend continuation but not strong enough to justify chasing a breakout long at market. The candles around 0.10446 also show a notable rejection and an evening star near the swing high, confirming supply overhead.\n\nStructure-wise, the market printed pivot lows at 0.09937 and 0.09949 after the first breakout leg, and since then price has been compressing above 0.100. That suggests a bullish pullback / support-hold scenario is higher probability than a fresh momentum entry. The fib cluster supports this idea well: 23.6% at 0.10110 is current support, 38.2% at 0.09902 aligns closely with the local pivot-low zone around 0.0993-0.0995, and 50% at 0.09735 sits above the broader breakout base and inside the bullish order block context. So the best setup is to buy controlled retracement into support, not to short a market that is still above all major moving averages.\n\nThe bullish order blocks from 0.09448-0.10139 and 0.09495-0.10265 confirm that current price is still inside a demand-rich region. As long as DOGE does not lose the 0.0973-0.0970 area decisively, the path of least resistance remains a retest of 0.1035 and then 0.10446. Above that, the next extension can reach 0.1068-0.1080. Because the market is not at ideal discount right now and momentum is mixed, conviction is moderate rather than high.\n\nStrategy: trend-following long on pullback into fib/pivot support.\nEntries:\n\n• 0.10095 near current 23.6% fib support and market pivot\n\n• 0.09945 at local pivot-low / 38.2% retracement confluence\n\n• 0.09760 just above 50% retracement and before invalidation zone\n\nStop loss should sit below the 50% fib and below the recent structure failure threshold, far enough to avoid noise but tight enough to preserve R. A stop at 0.09670 works because a move below it would break the pullback-continuation thesis and place price back under the stronger support cluster.\n\nTargets should scale into the overhead resistance ladder:\n\n• 0.10340 just below recent pivot high 0.10350\n\n• 0.10440 just below swing high 0.10446\n\n• 0.10680 as breakout extension\n\n• 0.10800 as fuller trend continuation target\n\nBreakeven should be activated after target 1 because that is where the first meaningful resistance is met. Conviction 0.66 gives amount 1.98% of equity.\n\n## Signal\n\n```\n/place MT\nCoin: #DOGE/USDT\nLeverage: -1\nDirection: LONG\nEntry: 1) 0.10095 2) 0.09945 3) 0.09760\nTarget: 1) 0.10340/30% 2) 0.10440/30% 3) 0.10680/25% 4) 0.10800/15%\nTrigger-BE-Target: 1\nMoving-Stop-Loss: 0\nSL: 0.09670\nAmount: 1.98%\nConfirmation: 0\nForce Open: 0\nConviction: 0.66\n```",
+    "signal": "MT\nCoin: #DOGE/USDT\nLeverage: -1\nDirection: LONG\nEntry: 1) 0.10095 2) 0.09945 3) 0.09760\nTarget: 1) 0.10340/30% 2) 0.10440/30% 3) 0.10680/25% 4) 0.10800/15%\nTrigger-BE-Target: 1\nMoving-Stop-Loss: 0\nSL: 0.09670\nAmount: 1.98%\nConfirmation: 0\nForce Open: 0\nConviction: 0.66\n```",
+    "validation": {
+      "signal": "Coin: DOGE/USDT\nLeverage: 47x\nDirection: long\nEntry: [0.10095, 0.09945, 0.0976]\nTargets: [(0.1034, 30.0), (0.1044, 30.0), (0.1068, 25.0), (0.108, 15.0)]\nStop loss: 0.0967\nPosition Size: 1.9799999999999998%\n",
+      "overall_score_pct": 83.3,
+      "overall_rating": "EXCELLENT",
+      "trade_direction": "LONG",
+      "stop_loss": "⚠️ STOP_LOSS: Stop loss quite tight (2.65%) - consider market volatility\n",
+      "stop_loss_score": 0.5,
+      "distance_pct": 2.65,
+      "entries": "✅ ENTRIES: Good entry spacing (max 1.9% gap)\n",
+      "entries_score": 1,
+      "max_gap_pct": 1.9,
+      "targets": "✅ TARGETS: Complete target allocation (100.0%)\n",
+      "targets_score": 1,
+      "total_allocation": 100.0,
+      "target_count": 4,
+      "progression_ok": 1,
+      "avg_entry": 0.1,
+      "stop_loss_risk_pct": 2.65,
+      "account_risk_pct": 2.47,
+      "weighted_risk_reward": 2.24,
+      "risk_reward_analysis": "  Target 0.1034: 4.09% gain, 1.54:1 R/R (30.0% allocation)\n  Target 0.1044: 5.1% gain, 1.92:1 R/R (30.0% allocation)\n  Target 0.1068: 7.52% gain, 2.84:1 R/R (25.0% allocation)\n  Target 0.108: 8.72% gain, 3.29:1 R/R (15.0% allocation)\n",
+      "recommendations": "• Signal shows good risk management and logic\n• Moderate account risk (2.5%) - acceptable for experienced traders\n"
+    },
+    "score": 83.3
+  }
+]

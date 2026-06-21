@@ -1,0 +1,2 @@
+/no_signal MT
+Reason: 4h structure is strongly bearish with consecutive lower highs/lower lows, rising sell volume into fresh lows, and no confirmed reversal or reclaim of support for a favorable standalone setup

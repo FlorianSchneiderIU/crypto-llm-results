@@ -1,0 +1,31 @@
+[
+  {
+    "attempt": 1,
+    "response": "## Thought summary\n\nDOGE/USDT is currently trading inside the post-sweep demand area created by the 2026-05-10 20:00 4h candle. That candle is the key Smart Money event on this chart: price swept sell-side liquidity below the prior lows around 0.10783 / 0.10788, extended into 0.10647, then closed strongly bullish at 0.11246 on the largest recent volume spike. This is more consistent with a liquidity raid and bullish displacement than with a clean bearish breakdown.\n\nAfter that sweep, price retraced back into the bullish mitigation / order-block zone around 0.10859-0.11096. Current price at 0.11009 is also very close to the 61.8% Fibonacci retracement at 0.10999008, which places the entry in a reasonable discount/mitigation area relative to the recent 0.10647-0.11283 impulse range. This supports a long setup rather than chasing strength into premium.\n\nThe bullish case remains valid as long as price holds above the post-sweep demand structure. I am placing the stop below the local demand invalidation and below the 0.10783 / 0.10788 liquidity area, at 0.10742. If price trades below that, the bullish sweep-and-reclaim idea is invalidated and the market is likely accepting lower prices again.\n\nTargets are liquidity-based. First target is the recent intraday resistance around 0.11180, second is the local buy-side liquidity high at 0.11283, third is the Fibonacci 23.6% / resistance area around 0.11436, and final target is the upper swing liquidity below the 0.11706 high at 0.11650. Conviction is moderate because the 4h structure is constructive after the sell-side sweep, but latest momentum has cooled and price is still below the 4h SMA50.\n\n## Signal\n\n```\n/place MT\nCoin: #DOGE/USDT\nLeverage: -1\nDirection: LONG\nEntry: 1) 0.11009 2) 0.10955 3) 0.10885\nTarget: 1) 0.1118/25% 2) 0.11283/30% 3) 0.11436/25% 4) 0.1165/20%\nTrigger-BE-Target: 1\nMoving-Stop-Loss: 0\nSL: 0.10742\nAmount: 1.86%\nConfirmation: 0\nForce Open: 0\nConviction: 0.62\n```",
+    "signal": "MT\nCoin: #DOGE/USDT\nLeverage: -1\nDirection: LONG\nEntry: 1) 0.11009 2) 0.10955 3) 0.10885\nTarget: 1) 0.1118/25% 2) 0.11283/30% 3) 0.11436/25% 4) 0.1165/20%\nTrigger-BE-Target: 1\nMoving-Stop-Loss: 0\nSL: 0.10742\nAmount: 1.86%\nConfirmation: 0\nForce Open: 0\nConviction: 0.62\n```",
+    "validation": {
+      "signal": "Coin: DOGE/USDT\nLeverage: 58x\nDirection: long\nEntry: [0.11009, 0.10955, 0.10885]\nTargets: [(0.1118, 25.0), (0.11283, 30.0), (0.11436, 25.0), (0.1165, 20.0)]\nStop loss: 0.10742\nPosition Size: 1.86%\n",
+      "overall_score_pct": 83.3,
+      "overall_rating": "EXCELLENT",
+      "trade_direction": "LONG",
+      "stop_loss": "⚠️ STOP_LOSS: Stop loss quite tight (1.90%) - consider market volatility\n",
+      "stop_loss_score": 0.5,
+      "distance_pct": 1.9,
+      "entries": "✅ ENTRIES: Good entry spacing (max 0.6% gap)\n",
+      "entries_score": 1,
+      "max_gap_pct": 0.64,
+      "targets": "✅ TARGETS: Complete target allocation (100.0%)\n",
+      "targets_score": 1,
+      "total_allocation": 100.0,
+      "target_count": 4,
+      "progression_ok": 1,
+      "avg_entry": 0.11,
+      "stop_loss_risk_pct": 1.9,
+      "account_risk_pct": 2.05,
+      "weighted_risk_reward": 2.02,
+      "risk_reward_analysis": "  Target 0.1118: 2.1% gain, 1.11:1 R/R (25.0% allocation)\n  Target 0.11283: 3.04% gain, 1.61:1 R/R (30.0% allocation)\n  Target 0.11436: 4.44% gain, 2.34:1 R/R (25.0% allocation)\n  Target 0.1165: 6.4% gain, 3.37:1 R/R (20.0% allocation)\n",
+      "recommendations": "• Signal shows good risk management and logic\n• Moderate account risk (2.0%) - acceptable for experienced traders\n"
+    },
+    "score": 83.3
+  }
+]

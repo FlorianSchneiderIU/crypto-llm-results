@@ -1,0 +1,1 @@
+I'll analyze the XRP/USDT 4h data to develop a trading signal.

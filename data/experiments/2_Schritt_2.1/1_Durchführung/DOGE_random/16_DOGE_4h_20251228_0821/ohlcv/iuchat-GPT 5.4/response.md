@@ -1,0 +1,2 @@
+/no_signal MT
+Reason: 4h structure is still bearish with lower highs, and current price sits mid-range between 0.1230 support and 0.1249-0.1260 resistance, giving poor asymmetry and no clean breakout or pullback entry.

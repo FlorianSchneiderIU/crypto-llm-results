@@ -1,0 +1,2 @@
+/no_signal MT
+Reason: 4h setup is mixed with price trapped between local support 67300-67600 and resistance 68350-68950 while momentum is weakening and risk-reward is not favorable without breakout confirmation

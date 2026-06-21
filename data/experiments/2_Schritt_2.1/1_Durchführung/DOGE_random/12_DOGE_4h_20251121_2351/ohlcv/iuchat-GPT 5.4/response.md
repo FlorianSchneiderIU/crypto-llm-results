@@ -1,0 +1,2 @@
+/no_signal MT
+Reason: 4h structure remains bearish with lower highs and lower lows, and current price is trapped in a weak bounce directly above fresh breakdown support without a confirmed reversal or favorable R:R setup

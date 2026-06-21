@@ -1,0 +1,2 @@
+/no_signal MT
+Reason: Mixed 4h structure: BTC is pinned between EMA/SMA50 support around 90090-90325 and SMA25/rejection resistance around 90895-91750, with bullish MACD crossover but bearish failed breakout candle, so no favorable standalone R:R setup.

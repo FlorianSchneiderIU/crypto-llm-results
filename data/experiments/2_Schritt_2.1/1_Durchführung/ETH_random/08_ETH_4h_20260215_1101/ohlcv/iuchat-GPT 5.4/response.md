@@ -1,0 +1,2 @@
+/no_signal MT
+Reason: 4h price is range-bound between roughly 2050 support and 2100-2110 resistance with current price sitting mid-range, giving poor reward-to-risk and no clean breakout or pullback edge

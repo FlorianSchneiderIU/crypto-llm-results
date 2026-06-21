@@ -1,0 +1,2 @@
+/no_signal MT
+Reason: 4h structure is range-bound and indecisive around mid-range support/resistance, with no favorable R multiple from current price and no clean breakout or capitulation entry zone yet

@@ -1,0 +1,2 @@
+/no_signal MT
+Reason: 4h trend remains bearish below SMA50/200 and EMA26/50, while price is trapped mid-range between 0.12067 support and 0.12381-0.12638 resistance, giving weak reward-to-risk and no clear confirmation breakout or reversal setup

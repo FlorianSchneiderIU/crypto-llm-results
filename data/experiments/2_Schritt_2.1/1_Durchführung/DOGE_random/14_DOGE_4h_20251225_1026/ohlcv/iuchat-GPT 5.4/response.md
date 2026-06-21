@@ -1,0 +1,2 @@
+/no_signal MT
+Reason: 4h structure is range-bound to bearish with lower highs, price sitting near support after a breakdown, and current location offers poor reward-to-risk for both LONG and SHORT without further confirmation

@@ -1,0 +1,2 @@
+/no_signal MT
+Reason: 4h structure is range-bound and choppy between support near 66200-65700 and resistance near 67100-67600, with current price sitting mid-range and no favorable asymmetric breakout or pullback entry right now

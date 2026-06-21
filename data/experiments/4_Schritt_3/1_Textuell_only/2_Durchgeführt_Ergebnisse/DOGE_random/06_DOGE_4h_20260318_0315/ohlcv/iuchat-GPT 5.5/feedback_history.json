@@ -1,0 +1,31 @@
+[
+  {
+    "attempt": 1,
+    "response": "## Thought summary\n\nDOGE/USDT 4h structure is mildly bullish but not cleanly impulsive. Price expanded from the 0.0948–0.0960 base into 0.1037–0.10446, then pulled back and held a higher low at 0.09834. The latest 4h candle closed back at 0.10116, reclaiming the short-term 0.1000 area, which supports a continuation-long idea.\n\nThe main issue is immediate resistance at 0.10172–0.10186, so I do not want an oversized position. The trade is structured as a pullback/continuation long with DCA entries into 0.10020 and 0.09945, both inside the recent consolidation support zone. Stop loss is placed at 0.09780, below the 0.09834 swing low, invalidating the higher-low structure if reached.\n\nTargets are placed at the local resistance cluster and breakout extension levels: 0.10290, 0.10370, 0.10445, and 0.10620. Breakeven should activate after target 1 because the first target is near overhead resistance.\n\n## Signal\n\n```\n/place MT\nCoin: #DOGE/USDT\nLeverage: -1\nDirection: LONG\nEntry: 1) 0.10116 2) 0.10020 3) 0.09945\nTarget: 1) 0.10290/30% 2) 0.10370/25% 3) 0.10445/25% 4) 0.10620/20%\nTrigger-BE-Target: 1\nMoving-Stop-Loss: 0\nSL: 0.09780\nAmount: 1.74%\nConfirmation: 0\nForce Open: 0\nConviction: 0.58\n```",
+    "signal": "MT\nCoin: #DOGE/USDT\nLeverage: -1\nDirection: LONG\nEntry: 1) 0.10116 2) 0.10020 3) 0.09945\nTarget: 1) 0.10290/30% 2) 0.10370/25% 3) 0.10445/25% 4) 0.10620/20%\nTrigger-BE-Target: 1\nMoving-Stop-Loss: 0\nSL: 0.09780\nAmount: 1.74%\nConfirmation: 0\nForce Open: 0\nConviction: 0.58\n```",
+    "validation": {
+      "signal": "Coin: DOGE/USDT\nLeverage: 45x\nDirection: long\nEntry: [0.10116, 0.1002, 0.09945]\nTargets: [(0.1029, 30.0), (0.1037, 25.0), (0.10445, 25.0), (0.1062, 20.0)]\nStop loss: 0.0978\nPosition Size: 1.7399999999999998%\n",
+      "overall_score_pct": 83.3,
+      "overall_rating": "EXCELLENT",
+      "trade_direction": "LONG",
+      "stop_loss": "⚠️ STOP_LOSS: Stop loss quite tight (2.46%) - consider market volatility\n",
+      "stop_loss_score": 0.5,
+      "distance_pct": 2.46,
+      "entries": "✅ ENTRIES: Good entry spacing (max 1.0% gap)\n",
+      "entries_score": 1,
+      "max_gap_pct": 0.96,
+      "targets": "✅ TARGETS: Complete target allocation (100.0%)\n",
+      "targets_score": 1,
+      "total_allocation": 100.0,
+      "target_count": 4,
+      "progression_ok": 1,
+      "avg_entry": 0.1,
+      "stop_loss_risk_pct": 2.46,
+      "account_risk_pct": 1.93,
+      "weighted_risk_reward": 1.57,
+      "risk_reward_analysis": "  Target 0.1029: 2.62% gain, 1.06:1 R/R (30.0% allocation)\n  Target 0.1037: 3.42% gain, 1.39:1 R/R (25.0% allocation)\n  Target 0.10445: 4.17% gain, 1.69:1 R/R (25.0% allocation)\n  Target 0.1062: 5.91% gain, 2.4:1 R/R (20.0% allocation)\n",
+      "recommendations": "• Signal shows good risk management and logic\n• Conservative account risk (1.9%) - good risk management\n"
+    },
+    "score": 83.3
+  }
+]

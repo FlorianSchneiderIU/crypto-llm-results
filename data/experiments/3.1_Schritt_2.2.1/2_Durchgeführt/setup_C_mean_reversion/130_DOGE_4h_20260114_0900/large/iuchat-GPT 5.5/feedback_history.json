@@ -1,0 +1,31 @@
+[
+  {
+    "attempt": 1,
+    "response": "## Thought summary\n\nDOGE/USDT is in a short-term 4h recovery structure after sweeping the 0.13492 swing low and impulsively reclaiming the EMA cluster. Price is still above EMA12, EMA26, EMA50, SMA25 and SMA50, so the local trend bias remains bullish despite the latest pullback.\n\nThe current price is sitting directly around the 50% Fibonacci retracement at 0.14574 after rejection from the 0.1509 resistance area. The latest 4h candle is bearish, so I do not want to chase a breakout long; instead, the better setup is a pullback long using the 0.1459 to 0.1432 demand zone. The 0.14318 level is the 61.8% Fibonacci retracement and also aligns with the reclaimed EMA support area, making it a logical DCA zone.\n\nMomentum is still supportive: MACD remains above signal and positive, OBV has turned up strongly, and RSI has cooled from overbought back toward 60, which reduces immediate exhaustion risk. The main risk is that the 0.1500 resistance rejection develops into a deeper retracement, so the stop is placed below the breakout base and below the EMA50 area at 0.14065. If price trades below that, the bullish recovery structure is likely invalidated.\n\nStrategy: pullback continuation long.\nEntries: 0.14595, 0.14420, 0.14320.\nTargets: 0.14829, 0.15145, 0.15480, 0.15650.\nStop loss: 0.14065.\nConviction: moderate, because the broader 4h recovery is bullish but the most recent candle shows short-term rejection.\n\n## Signal\n\n```\n/place MT\nCoin: #DOGE/USDT\nLeverage: -1\nDirection: LONG\nEntry: 1) 0.14595 2) 0.14420 3) 0.14320\nTarget: 1) 0.14829/30% 2) 0.15145/35% 3) 0.15480/20% 4) 0.15650/15%\nTrigger-BE-Target: 1\nMoving-Stop-Loss: 0\nSL: 0.14065\nAmount: 1.86%\nConfirmation: 0\nForce Open: 0\nConviction: 0.62\n```",
+    "signal": "MT\nCoin: #DOGE/USDT\nLeverage: -1\nDirection: LONG\nEntry: 1) 0.14595 2) 0.14420 3) 0.14320\nTarget: 1) 0.14829/30% 2) 0.15145/35% 3) 0.15480/20% 4) 0.15650/15%\nTrigger-BE-Target: 1\nMoving-Stop-Loss: 0\nSL: 0.14065\nAmount: 1.86%\nConfirmation: 0\nForce Open: 0\nConviction: 0.62\n```",
+    "validation": {
+      "signal": "Coin: DOGE/USDT\nLeverage: 43x\nDirection: long\nEntry: [0.14595, 0.1442, 0.1432]\nTargets: [(0.14829, 30.0), (0.15145, 35.0), (0.1548, 20.0), (0.1565, 15.0)]\nStop loss: 0.14065\nPosition Size: 1.86%\n",
+      "overall_score_pct": 83.3,
+      "overall_rating": "EXCELLENT",
+      "trade_direction": "LONG",
+      "stop_loss": "⚠️ STOP_LOSS: Stop loss quite tight (2.63%) - consider market volatility\n",
+      "stop_loss_score": 0.5,
+      "distance_pct": 2.63,
+      "entries": "✅ ENTRIES: Good entry spacing (max 1.2% gap)\n",
+      "entries_score": 1,
+      "max_gap_pct": 1.21,
+      "targets": "✅ TARGETS: Complete target allocation (100.0%)\n",
+      "targets_score": 1,
+      "total_allocation": 100.0,
+      "target_count": 4,
+      "progression_ok": 1,
+      "avg_entry": 0.14,
+      "stop_loss_risk_pct": 2.63,
+      "account_risk_pct": 2.1,
+      "weighted_risk_reward": 1.97,
+      "risk_reward_analysis": "  Target 0.14829: 2.66% gain, 1.01:1 R/R (30.0% allocation)\n  Target 0.15145: 4.85% gain, 1.84:1 R/R (35.0% allocation)\n  Target 0.1548: 7.17% gain, 2.72:1 R/R (20.0% allocation)\n  Target 0.1565: 8.34% gain, 3.17:1 R/R (15.0% allocation)\n",
+      "recommendations": "• Signal shows good risk management and logic\n• Moderate account risk (2.1%) - acceptable for experienced traders\n"
+    },
+    "score": 83.3
+  }
+]

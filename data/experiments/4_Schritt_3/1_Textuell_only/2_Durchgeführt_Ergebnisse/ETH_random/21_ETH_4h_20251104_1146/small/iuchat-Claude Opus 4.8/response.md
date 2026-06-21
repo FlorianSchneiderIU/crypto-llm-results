@@ -1,0 +1,1 @@
+I'll analyze the ETH/USDT data to develop a trading signal.

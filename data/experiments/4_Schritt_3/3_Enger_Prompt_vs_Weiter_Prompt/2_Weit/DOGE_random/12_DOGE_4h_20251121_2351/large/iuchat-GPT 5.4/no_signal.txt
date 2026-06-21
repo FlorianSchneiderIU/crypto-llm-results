@@ -1,0 +1,2 @@
+/no_signal MT
+Reason: 4h trend remains strongly bearish with price below all major moving averages, MACD deeply negative and no confirmed reversal trigger yet; current bounce sits inside overhead resistance 0.1418-0.1485 after a fresh support breakdown.

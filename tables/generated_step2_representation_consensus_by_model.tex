@@ -1,0 +1,28 @@
+\begin{table}[tb]
+\centering
+\small
+\caption{Within-model representation-consensus diagnostic. A market case and model are labelled as agreeing when the \texttt{ohlcv}, \texttt{small}, and \texttt{large} directional signals are all present and identical; profitability rows remain individual representation-level backtests.}
+\label{tab:generated_step2_representation_consensus_by_model}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lrrrrr}
+\hline
+\textbf{Model} & \textbf{Directions} & \textbf{n} & \textbf{Win (\%)} & \textbf{Net trade PnL mean (\%)} & \textbf{Net account PnL sum (\%)} \\
+\hline
+Claude Opus 4.7 & Agree & 159 & 49.1 & -3.31 & -6.68 \\
+Claude Opus 4.7 & Disagree & 139 & 48.2 & 16.04 & 37.51 \\
+Claude Opus 4.8 & Agree & 206 & 54.9 & 2.69 & 6.52 \\
+Claude Opus 4.8 & Disagree & 90 & 55.6 & 5.04 & 7.59 \\
+GPT-5.4 & Agree & 54 & 51.9 & -5.53 & -8.07 \\
+GPT-5.4 & Disagree & 24 & 54.2 & -3.25 & -2.97 \\
+GPT-5.5 & Agree & 155 & 51.6 & 3.22 & 10.51 \\
+GPT-5.5 & Disagree & 129 & 59.7 & 7.65 & 17.42 \\
+Gemini 3.1 Pro & Agree & 180 & 46.7 & -17.82 & -76.25 \\
+Gemini 3.1 Pro & Disagree & 120 & 66.7 & 11.64 & 34.09 \\
+Mistral Medium & Agree & 145 & 48.3 & -4.61 & -17.38 \\
+Mistral Medium & Disagree & 135 & 48.9 & 3.32 & 9.65 \\
+Qwen 3.5 & Agree & 176 & 54.5 & 4.55 & 4.40 \\
+Qwen 3.5 & Disagree & 54 & 51.9 & -6.96 & -2.79 \\
+\hline
+\end{tabular}
+\end{adjustbox}
+\end{table}

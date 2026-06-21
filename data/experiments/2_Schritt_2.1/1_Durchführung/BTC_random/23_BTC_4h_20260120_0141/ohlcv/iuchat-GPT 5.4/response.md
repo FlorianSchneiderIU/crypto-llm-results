@@ -1,0 +1,2 @@
+/no_signal MT
+Reason: 4h structure is short-biased after a high-volume breakdown, but price is now sitting directly above local support around 91.9k-92.1k, leaving poor short R:R into support and no confirmed long reversal yet

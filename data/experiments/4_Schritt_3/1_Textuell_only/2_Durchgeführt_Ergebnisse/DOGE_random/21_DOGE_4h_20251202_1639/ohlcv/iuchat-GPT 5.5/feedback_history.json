@@ -1,0 +1,31 @@
+[
+  {
+    "attempt": 1,
+    "response": "## Thought summary\n\nDOGE/USDT shows a high-volume 4h reversal from the 0.13173 capitulation low, followed by a strong reclaim into the former breakdown zone around 0.1459-0.1463. The latest 4h candle is holding near the upper part of the impulsive recovery candle, which is short-term bullish as long as price remains above the reclaimed 0.1449 area.\n\nThe key bullish factor is the reclaim of the prior breakdown level near 0.146, supported by elevated volume on the recovery candle. This suggests the breakdown may have trapped shorts and that DOGE can continue mean-reverting toward the next resistance clusters at 0.1478, 0.1499, 0.1522 and 0.1550.\n\nThe trade idea is a long continuation setup from the reclaimed support area. Entry is near current price with one DCA slightly lower into the 0.1449 retest zone. Stop loss is placed below the reclaim structure at 0.14265, where a breakdown would invalidate the bullish recovery setup. Conviction is moderate because the broader 4h structure is still recovering after a sharp selloff, but the immediate reclaim and volume profile support a long attempt.\n\n## Signal\n\n```\n/place MT\nCoin: #DOGE/USDT\nLeverage: -1\nDirection: LONG\nEntry: 1) 0.14597 2) 0.14485\nTarget: 1) 0.14779/30% 2) 0.14990/30% 3) 0.15220/25% 4) 0.15500/15%\nTrigger-BE-Target: 1\nMoving-Stop-Loss: 0\nSL: 0.14265\nAmount: 1.89%\nConfirmation: 0\nForce Open: 0\nConviction: 0.63\n```",
+    "signal": "MT\nCoin: #DOGE/USDT\nLeverage: -1\nDirection: LONG\nEntry: 1) 0.14597 2) 0.14485\nTarget: 1) 0.14779/30% 2) 0.14990/30% 3) 0.15220/25% 4) 0.15500/15%\nTrigger-BE-Target: 1\nMoving-Stop-Loss: 0\nSL: 0.14265\nAmount: 1.89%\nConfirmation: 0\nForce Open: 0\nConviction: 0.63\n```",
+    "validation": {
+      "signal": "Coin: DOGE/USDT\nLeverage: 58x\nDirection: long\nEntry: [0.14597, 0.14485]\nTargets: [(0.14779, 30.0), (0.1499, 30.0), (0.1522, 25.0), (0.155, 15.0)]\nStop loss: 0.14265\nPosition Size: 1.8900000000000001%\n",
+      "overall_score_pct": 83.3,
+      "overall_rating": "EXCELLENT",
+      "trade_direction": "LONG",
+      "stop_loss": "⚠️ STOP_LOSS: Stop loss quite tight (1.90%) - consider market volatility\n",
+      "stop_loss_score": 0.5,
+      "distance_pct": 1.9,
+      "entries": "✅ ENTRIES: Good entry spacing (max 0.8% gap)\n",
+      "entries_score": 1,
+      "max_gap_pct": 0.77,
+      "targets": "✅ TARGETS: Complete target allocation (100.0%)\n",
+      "targets_score": 1,
+      "total_allocation": 100.0,
+      "target_count": 4,
+      "progression_ok": 1,
+      "avg_entry": 0.15,
+      "stop_loss_risk_pct": 1.9,
+      "account_risk_pct": 2.08,
+      "weighted_risk_reward": 1.88,
+      "risk_reward_analysis": "  Target 0.14779: 1.64% gain, 0.86:1 R/R (30.0% allocation)\n  Target 0.1499: 3.09% gain, 1.63:1 R/R (30.0% allocation)\n  Target 0.1522: 4.67% gain, 2.46:1 R/R (25.0% allocation)\n  Target 0.155: 6.6% gain, 3.47:1 R/R (15.0% allocation)\n",
+      "recommendations": "• Signal shows good risk management and logic\n• Moderate account risk (2.1%) - acceptable for experienced traders\n"
+    },
+    "score": 83.3
+  }
+]

@@ -1,0 +1,2 @@
+/no_signal MT
+Reason: BTC is breaking into local resistance after a vertical 4h expansion with elevated volume, so risk-reward is unfavorable for both fresh longs and shorts without a pullback or rejection confirmation

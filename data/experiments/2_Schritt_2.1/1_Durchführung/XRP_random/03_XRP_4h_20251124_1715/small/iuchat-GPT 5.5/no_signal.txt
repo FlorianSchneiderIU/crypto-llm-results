@@ -1,0 +1,2 @@
+/no_signal MT
+Reason: XRP is extended into 4h resistance after a large impulse candle; RSI is overbought and MACD/OBV momentum is bullish, so neither chasing long nor fading short offers favorable R:R without confirmation.

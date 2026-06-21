@@ -1,0 +1,31 @@
+[
+  {
+    "attempt": 1,
+    "response": "## Thought summary\n\nDOGE/USDT 4h shows a short-term bullish structure after the impulsive expansion from 0.0950 into the 0.1037-0.1045 area on Mar 16-17. Since that impulse, price has not fully broken down; instead it is consolidating just under local highs and holding above the 0.0994-0.1000 support pocket. That is constructive and favors a continuation setup rather than a fade.\n\nThe chart shows a clear sequence of higher lows from Mar 14 into Mar 16, followed by a sideways flag-like digestion near the top of the range. Current price at 0.10116 is sitting in the middle of that consolidation, above the prior breakout zone around 0.1000 and below resistance at 0.1018, 0.1035 and 0.1045. This gives a reasonable long bias on pullback entries into support.\n\nKey support levels visible in the 4h data are 0.1000/0.0997 first, then 0.0994, and deeper support around 0.0983 from the Mar 17 sweep low. If price loses 0.0983 on a closing basis, the local higher-low structure is damaged and the continuation thesis weakens materially, so the stop should sit below that invalidation.\n\nStrategy is a trend-following long on retracement into the consolidation support band. Entry ladder around 0.1009 and 0.1000 captures current value and the main breakout retest. Targets are placed into the overhead reaction levels: first at 0.1019 to pay quickly into the nearby ceiling, then 0.1035 at the recent swing resistance, then 0.1044 near the wick high. Risk/reward is acceptable because invalidation is below structure while upside retests prior highs.\n\nConviction is moderate, not maximum, because price is still inside resistance and not yet in a clean breakout. That supports reduced sizing.\n\n## Signal\n\n```\n/place MT\nCoin: #DOGE/USDT\nLeverage: -1\nDirection: LONG\nEntry: 1) 0.1009 2) 0.1000\nTarget: 1) 0.1019/35% 2) 0.1035/40% 3) 0.1044/25%\nTrigger-BE-Target: 1\nMoving-Stop-Loss: 0\nSL: 0.0979\nAmount: 1.8%\nConfirmation: 0\nForce Open: 0\nConviction: 0.6\n```",
+    "signal": "MT\nCoin: #DOGE/USDT\nLeverage: -1\nDirection: LONG\nEntry: 1) 0.1009 2) 0.1000\nTarget: 1) 0.1019/35% 2) 0.1035/40% 3) 0.1044/25%\nTrigger-BE-Target: 1\nMoving-Stop-Loss: 0\nSL: 0.0979\nAmount: 1.8%\nConfirmation: 0\nForce Open: 0\nConviction: 0.6\n```",
+    "validation": {
+      "signal": "Coin: DOGE/USDT\nLeverage: 43x\nDirection: long\nEntry: [0.1009, 0.1]\nTargets: [(0.1019, 35.0), (0.1035, 40.0), (0.1044, 25.0)]\nStop loss: 0.0979\nPosition Size: 1.8000000000000003%\n",
+      "overall_score_pct": 83.3,
+      "overall_rating": "EXCELLENT",
+      "trade_direction": "LONG",
+      "stop_loss": "⚠️ STOP_LOSS: Stop loss quite tight (2.54%) - consider market volatility\n",
+      "stop_loss_score": 0.5,
+      "distance_pct": 2.54,
+      "entries": "✅ ENTRIES: Good entry spacing (max 0.9% gap)\n",
+      "entries_score": 1,
+      "max_gap_pct": 0.9,
+      "targets": "✅ TARGETS: Complete target allocation (100.0%)\n",
+      "targets_score": 1,
+      "total_allocation": 100.0,
+      "target_count": 3,
+      "progression_ok": 1,
+      "avg_entry": 0.1,
+      "stop_loss_risk_pct": 2.54,
+      "account_risk_pct": 1.96,
+      "weighted_risk_reward": 1.06,
+      "risk_reward_analysis": "  Target 0.1019: 1.44% gain, 0.57:1 R/R (35.0% allocation)\n  Target 0.1035: 3.04% gain, 1.2:1 R/R (40.0% allocation)\n  Target 0.1044: 3.93% gain, 1.55:1 R/R (25.0% allocation)\n",
+      "recommendations": "• Signal shows good risk management and logic\n• Conservative account risk (2.0%) - good risk management\n"
+    },
+    "score": 83.3
+  }
+]

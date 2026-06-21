@@ -1,0 +1,2 @@
+/no_signal MT
+Reason: 4h structure remains bearish, but price is in discount after a sell-side liquidity sweep/reclaim around 107465-108105 with no bullish CHoCH; shorting here is low-quality and long lacks confirmation.

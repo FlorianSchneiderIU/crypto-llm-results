@@ -1,0 +1,2 @@
+/no_signal MT
+Reason: 4h structure is bearish with price below EMA50/SMA50, MACD in negative expansion, OBV weakening, and no high-R support reclaim yet; current bounce zone lacks a favorable standalone entry

@@ -1,0 +1,2 @@
+/no_signal MT
+Reason: 4h structure just suffered a high-volume breakdown with RSI6 deeply oversold, MACD histogram expanding bearish, and price losing short-term EMA support without a confirmed base, so risk/reward is unfavorable for both immediate long and fresh short here

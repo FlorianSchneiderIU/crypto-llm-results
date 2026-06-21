@@ -1,0 +1,31 @@
+[
+  {
+    "attempt": 1,
+    "response": "## Thought summary\n\nETH/USDT 4h structure is bullish. Price has broken above the prior local resistance zone around 2202-2209 with a strong impulsive 4h candle and elevated volume. The breakout follows several days of higher lows and compression around 2060-2120, which increases the probability of continuation rather than immediate full rejection.\n\nI prefer a long continuation setup, but not with full chase exposure only at the high. The entries are layered around current price and the breakout retest area. The stop is placed below the current impulse candle low and below the breakout retest zone, because a move below 2161 would invalidate the clean continuation structure. Targets are placed into the next upside extension zones: first near 2268, then 2305, 2360 and 2425.\n\nEntry: 2235.85, 2209.50, 2182.00\nTargets: 2268, 2305, 2360, 2425\nStop loss: 2161.00\nConviction: 0.70\nAmount: 2.10%\n\n## Signal\n\n```\n/place MT\nCoin: #ETH/USDT\nLeverage: -1\nDirection: LONG\nEntry: 1) 2235.85 2) 2209.5 3) 2182\nTarget: 1) 2268/30% 2) 2305/30% 3) 2360/25% 4) 2425/15%\nTrigger-BE-Target: 1\nMoving-Stop-Loss: 0\nSL: 2161\nAmount: 2.10%\nConfirmation: 0\nForce Open: 0\nConviction: 0.70\n```",
+    "signal": "MT\nCoin: #ETH/USDT\nLeverage: -1\nDirection: LONG\nEntry: 1) 2235.85 2) 2209.5 3) 2182\nTarget: 1) 2268/30% 2) 2305/30% 3) 2360/25% 4) 2425/15%\nTrigger-BE-Target: 1\nMoving-Stop-Loss: 0\nSL: 2161\nAmount: 2.10%\nConfirmation: 0\nForce Open: 0\nConviction: 0.70\n```",
+    "validation": {
+      "signal": "Coin: ETH/USDT\nLeverage: 56x\nDirection: long\nEntry: [2235.85, 2209.5, 2182.0]\nTargets: [(2268.0, 30.0), (2305.0, 30.0), (2360.0, 25.0), (2425.0, 15.0)]\nStop loss: 2161.0\nPosition Size: 2.1%\n",
+      "overall_score_pct": 83.3,
+      "overall_rating": "EXCELLENT",
+      "trade_direction": "LONG",
+      "stop_loss": "⚠️ STOP_LOSS: Stop loss quite tight (2.18%) - consider market volatility\n",
+      "stop_loss_score": 0.5,
+      "distance_pct": 2.18,
+      "entries": "✅ ENTRIES: Good entry spacing (max 1.3% gap)\n",
+      "entries_score": 1,
+      "max_gap_pct": 1.26,
+      "targets": "✅ TARGETS: Complete target allocation (100.0%)\n",
+      "targets_score": 1,
+      "total_allocation": 100.0,
+      "target_count": 4,
+      "progression_ok": 1,
+      "avg_entry": 2209.12,
+      "stop_loss_risk_pct": 2.18,
+      "account_risk_pct": 2.56,
+      "weighted_risk_reward": 2.42,
+      "risk_reward_analysis": "  Target 2268.0: 2.67% gain, 1.22:1 R/R (30.0% allocation)\n  Target 2305.0: 4.34% gain, 1.99:1 R/R (30.0% allocation)\n  Target 2360.0: 6.83% gain, 3.14:1 R/R (25.0% allocation)\n  Target 2425.0: 9.77% gain, 4.49:1 R/R (15.0% allocation)\n",
+      "recommendations": "• Signal shows good risk management and logic\n• Moderate account risk (2.6%) - acceptable for experienced traders\n"
+    },
+    "score": 83.3
+  }
+]

@@ -1,0 +1,31 @@
+[
+  {
+    "attempt": 1,
+    "response": "## Thought summary\n\nETH/USDT 4h structure has shifted short-term bullish after the 1911.11 swing low. Price printed higher lows and higher highs through Mar 9-10, reclaiming the 2034-2055 area and now trading around 2061.69. The latest 4h candles pushed above the prior local resistance cluster at 2053-2059, which turns that zone into potential support on a retest.\n\nThe setup is a breakout-retest long. Entry is placed near the reclaimed breakout area, with a second entry slightly lower around 2044.5 to catch a deeper retest without chasing strength. The stop is below the recent 4h higher-low structure and below the breakout zone at 2018.8. Targets are layered into the next visible 4h resistance levels: 2092.8, 2127.8, 2163.5, and 2198.9. Since price is already close to the first resistance band, conviction is moderate rather than aggressive.\n\n## Signal\n\n```\n/place MT\nCoin: #ETH/USDT\nLeverage: -1\nDirection: LONG\nEntry: 1) 2058.0 2) 2044.5\nTarget: 1) 2092.8/35% 2) 2127.8/35% 3) 2163.5/20% 4) 2198.9/10%\nTrigger-BE-Target: 1\nMoving-Stop-Loss: 0\nSL: 2018.8\nAmount: 1.74%\nConfirmation: 0\nForce Open: 0\nConviction: 0.58\n```",
+    "signal": "MT\nCoin: #ETH/USDT\nLeverage: -1\nDirection: LONG\nEntry: 1) 2058.0 2) 2044.5\nTarget: 1) 2092.8/35% 2) 2127.8/35% 3) 2163.5/20% 4) 2198.9/10%\nTrigger-BE-Target: 1\nMoving-Stop-Loss: 0\nSL: 2018.8\nAmount: 1.74%\nConfirmation: 0\nForce Open: 0\nConviction: 0.58\n```",
+    "validation": {
+      "signal": "Coin: ETH/USDT\nLeverage: 70x\nDirection: long\nEntry: [2058.0, 2044.5]\nTargets: [(2092.8, 35.0), (2127.8, 35.0), (2163.5, 20.0), (2198.9, 10.0)]\nStop loss: 2018.8\nPosition Size: 1.7399999999999998%\n",
+      "overall_score_pct": 83.3,
+      "overall_rating": "EXCELLENT",
+      "trade_direction": "LONG",
+      "stop_loss": "⚠️ STOP_LOSS: Stop loss quite tight (1.58%) - consider market volatility\n",
+      "stop_loss_score": 0.5,
+      "distance_pct": 1.58,
+      "entries": "✅ ENTRIES: Good entry spacing (max 0.7% gap)\n",
+      "entries_score": 1,
+      "max_gap_pct": 0.66,
+      "targets": "✅ TARGETS: Complete target allocation (100.0%)\n",
+      "targets_score": 1,
+      "total_allocation": 100.0,
+      "target_count": 4,
+      "progression_ok": 1,
+      "avg_entry": 2051.25,
+      "stop_loss_risk_pct": 1.58,
+      "account_risk_pct": 1.93,
+      "weighted_risk_reward": 2.42,
+      "risk_reward_analysis": "  Target 2092.8: 2.03% gain, 1.28:1 R/R (35.0% allocation)\n  Target 2127.8: 3.73% gain, 2.36:1 R/R (35.0% allocation)\n  Target 2163.5: 5.47% gain, 3.46:1 R/R (20.0% allocation)\n  Target 2198.9: 7.2% gain, 4.55:1 R/R (10.0% allocation)\n",
+      "recommendations": "• Signal shows good risk management and logic\n• Conservative account risk (1.9%) - good risk management\n"
+    },
+    "score": 83.3
+  }
+]

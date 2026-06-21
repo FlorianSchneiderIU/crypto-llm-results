@@ -1,0 +1,31 @@
+[
+  {
+    "attempt": 1,
+    "response": "## Thought summary\n\nBTC/USDT on the 4h chart remains structurally bullish: price is above SMA25, SMA50, SMA200 and the EMA stack is still positively aligned. The last completed candle is important because BTC flushed aggressively into 91275.8, then reclaimed back to 93748.0, which looks like stop-run absorption and a bullish reclaim of the prior breakdown zone.\n\nThe caution is that price is now close to the 94000-94800 resistance band, while MACD histogram is still negative and momentum has cooled from the prior impulse. Because of that, I do not want maximum account exposure, and I prefer a scaled long with DCA into the reclaimed support area.\n\nStrategy: trend-following long after bullish reclaim.\nEntry: current area plus pullbacks into 92980 and 92380.\nTargets: 94480, 95250, 96350, 97800.\nStop loss: 91840, below the reclaimed 92098 reaction low.\nConviction: moderate at 0.58, so amount is 1.74%.\n\n## Signal\n\n```\n/place MT\nCoin: #BTC/USDT\nLeverage: -1\nDirection: LONG\nEntry: 1) 93748.0 2) 92980.0 3) 92380.0\nTarget: 1) 94480.0/15% 2) 95250.0/25% 3) 96350.0/35% 4) 97800.0/25%\nTrigger-BE-Target: 1\nMoving-Stop-Loss: 0\nSL: 91840.0\nAmount: 1.74%\nConfirmation: 0\nForce Open: 0\nConviction: 0.58\n```",
+    "signal": "MT\nCoin: #BTC/USDT\nLeverage: -1\nDirection: LONG\nEntry: 1) 93748.0 2) 92980.0 3) 92380.0\nTarget: 1) 94480.0/15% 2) 95250.0/25% 3) 96350.0/35% 4) 97800.0/25%\nTrigger-BE-Target: 1\nMoving-Stop-Loss: 0\nSL: 91840.0\nAmount: 1.74%\nConfirmation: 0\nForce Open: 0\nConviction: 0.58\n```",
+    "validation": {
+      "signal": "Coin: BTC/USDT\nLeverage: 96x\nDirection: long\nEntry: [93748.0, 92980.0, 92380.0]\nTargets: [(94480.0, 15.0), (95250.0, 25.0), (96350.0, 35.0), (97800.0, 25.0)]\nStop loss: 91840.0\nPosition Size: 1.7399999999999998%\n",
+      "overall_score_pct": 83.3,
+      "overall_rating": "EXCELLENT",
+      "trade_direction": "LONG",
+      "stop_loss": "⚠️ STOP_LOSS: Stop loss quite tight (1.29%) - consider market volatility\n",
+      "stop_loss_score": 0.5,
+      "distance_pct": 1.29,
+      "entries": "✅ ENTRIES: Good entry spacing (max 0.8% gap)\n",
+      "entries_score": 1,
+      "max_gap_pct": 0.83,
+      "targets": "✅ TARGETS: Complete target allocation (100.0%)\n",
+      "targets_score": 1,
+      "total_allocation": 100.0,
+      "target_count": 4,
+      "progression_ok": 1,
+      "avg_entry": 93036.0,
+      "stop_loss_risk_pct": 1.29,
+      "account_risk_pct": 2.15,
+      "weighted_risk_reward": 2.61,
+      "risk_reward_analysis": "  Target 94480.0: 1.55% gain, 1.21:1 R/R (15.0% allocation)\n  Target 95250.0: 2.38% gain, 1.85:1 R/R (25.0% allocation)\n  Target 96350.0: 3.56% gain, 2.77:1 R/R (35.0% allocation)\n  Target 97800.0: 5.12% gain, 3.98:1 R/R (25.0% allocation)\n",
+      "recommendations": "• Signal shows good risk management and logic\n• Moderate account risk (2.1%) - acceptable for experienced traders\n"
+    },
+    "score": 83.3
+  }
+]

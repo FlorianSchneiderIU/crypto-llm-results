@@ -1,0 +1,31 @@
+[
+  {
+    "attempt": 1,
+    "response": "## Thought summary\n\nETH/USDT is trading directly under the 4h recovery breakdown area after a strong rejection from the 2167.95 pivot high. The key bearish evidence is the large 4h sell candle on 2026-04-02 00:00 that broke below 2108.81 and 2082.22, followed by weak recovery attempts that failed to reclaim the 2072-2085 resistance cluster.\n\nCurrent price is 2057.18, sitting below the 4h SMA25 at 2072.35, below the EMA50 at 2073.84, and below the SMA200 at 2082.71. The Fib 50% level at 2062.34 is acting as immediate resistance, while the Fib 61.8% level at 2033.04 is the next downside magnet. MACD remains above zero but momentum has clearly rolled over, with MACD histogram negative and expanding at -6.596, confirming short-term bearish pressure.\n\nThe trade idea is a bearish continuation short while price remains capped below 2085-2092. I use a second entry near 2072.8 to average into a resistance retest. The stop is placed above the 2091.64 Fib 38.2% level and above the recent intraday rejection zone, because a reclaim above that area would invalidate the bearish continuation setup.\n\nEntries: 2057.18 and 2072.80\nTargets: 2033.04, 2016.80, 1991.33, 1940.00\nStop loss: 2095.20\nConviction: 0.58\nAmount: 1.74%\n\n## Signal\n\n```\n/place MT\nCoin: #ETH/USDT\nLeverage: -1\nDirection: SHORT\nEntry: 1) 2057.18 2) 2072.8\nTarget: 1) 2033.04/35% 2) 2016.8/30% 3) 1991.33/25% 4) 1940/10%\nTrigger-BE-Target: 1\nMoving-Stop-Loss: 0\nSL: 2095.2\nAmount: 1.74%\nConfirmation: 0\nForce Open: 0\nConviction: 0.58\n```",
+    "signal": "MT\nCoin: #ETH/USDT\nLeverage: -1\nDirection: SHORT\nEntry: 1) 2057.18 2) 2072.8\nTarget: 1) 2033.04/35% 2) 2016.8/30% 3) 1991.33/25% 4) 1940/10%\nTrigger-BE-Target: 1\nMoving-Stop-Loss: 0\nSL: 2095.2\nAmount: 1.74%\nConfirmation: 0\nForce Open: 0\nConviction: 0.58\n```",
+    "validation": {
+      "signal": "Coin: ETH/USDT\nLeverage: 78x\nDirection: short\nEntry: [2057.18, 2072.8]\nTargets: [(2033.04, 35.0), (2016.8, 30.0), (1991.33, 25.0), (1940.0, 10.0)]\nStop loss: 2095.2\nPosition Size: 1.7399999999999998%\n",
+      "overall_score_pct": 83.3,
+      "overall_rating": "EXCELLENT",
+      "trade_direction": "SHORT",
+      "stop_loss": "⚠️ STOP_LOSS: Stop loss quite tight (1.46%) - consider market volatility\n",
+      "stop_loss_score": 0.5,
+      "distance_pct": 1.46,
+      "entries": "✅ ENTRIES: Good entry spacing (max 0.8% gap)\n",
+      "entries_score": 1,
+      "max_gap_pct": 0.76,
+      "targets": "✅ TARGETS: Complete target allocation (100.0%)\n",
+      "targets_score": 1,
+      "total_allocation": 100.0,
+      "target_count": 4,
+      "progression_ok": 1,
+      "avg_entry": 2064.99,
+      "stop_loss_risk_pct": 1.46,
+      "account_risk_pct": 1.99,
+      "weighted_risk_reward": 1.87,
+      "risk_reward_analysis": "  Target 2033.04: 1.55% gain, 1.06:1 R/R (35.0% allocation)\n  Target 2016.8: 2.33% gain, 1.6:1 R/R (30.0% allocation)\n  Target 1991.33: 3.57% gain, 2.44:1 R/R (25.0% allocation)\n  Target 1940.0: 6.05% gain, 4.14:1 R/R (10.0% allocation)\n",
+      "recommendations": "• Signal shows good risk management and logic\n• Conservative account risk (2.0%) - good risk management\n"
+    },
+    "score": 83.3
+  }
+]

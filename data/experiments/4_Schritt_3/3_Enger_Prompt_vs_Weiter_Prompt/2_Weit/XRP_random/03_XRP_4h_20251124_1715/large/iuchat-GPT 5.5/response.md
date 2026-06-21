@@ -1,0 +1,2 @@
+/no_signal MT
+Reason: XRP/USDT is extended into 4h bearish order-block resistance at 2.127-2.241 with RSI6 86 / RSI12 74 after a vertical marubozu; long entry has poor R:R here, while shorting is unsafe against fresh MACD/OBV momentum.

@@ -1,0 +1,2 @@
+/no_signal MT
+Reason: 4h structure is in a momentum pullback with bearish MACD cross, weakening OBV, RSI deterioration, and price losing short-term EMA support while sitting between resistance near 95800-96800 and major support much lower, so risk/reward is unfavorable for a confirmation-free setup

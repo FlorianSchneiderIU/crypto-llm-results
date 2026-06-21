@@ -1,0 +1,2 @@
+/no_signal MT
+Reason: 4h trend is decisively bearish with price below EMA/SMA stack, MACD expanding negatively, and current price sitting between weak oversold bounce conditions and nearby resistance, giving poor risk-reward for both long and short right now

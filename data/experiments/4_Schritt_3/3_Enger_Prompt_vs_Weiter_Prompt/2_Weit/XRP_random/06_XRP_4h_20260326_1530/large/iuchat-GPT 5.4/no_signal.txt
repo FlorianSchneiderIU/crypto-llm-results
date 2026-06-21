@@ -1,0 +1,2 @@
+/no_signal MT
+Reason: 4h trend remains bearish with price below EMA50/SMA50, MACD accelerating down, and current price sitting too close to swing low support without confirmed reversal or favorable R:R for either long or short

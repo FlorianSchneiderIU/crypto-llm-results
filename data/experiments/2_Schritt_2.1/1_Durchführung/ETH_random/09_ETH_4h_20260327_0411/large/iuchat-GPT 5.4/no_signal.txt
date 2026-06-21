@@ -1,0 +1,2 @@
+/no_signal MT
+Reason: 4h structure is trapped inside a mixed zone with price near 78.6% fib support but still below SMA25/50 and EMA cluster, while MACD remains bearish and nearby overhead supply from 2063-2172 creates poor asymmetric R:R without confirmation

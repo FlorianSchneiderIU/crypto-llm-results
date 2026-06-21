@@ -1,0 +1,2 @@
+/no_signal MT
+Reason: 4h structure is mixed at a key 0.1388-0.1419 support/retracement zone while momentum remains bearish below the major EMAs/SMA200, so there is no favorable standalone setup with sufficient edge right now

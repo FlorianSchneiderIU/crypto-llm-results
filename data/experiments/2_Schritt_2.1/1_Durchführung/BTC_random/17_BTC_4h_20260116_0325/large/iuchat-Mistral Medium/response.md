@@ -1,0 +1,1 @@
+query_knowledge_files{"query": "BTC/USDT 4h chart analysis for mean reversion, trend following, or breakout strategies", "count": 5}

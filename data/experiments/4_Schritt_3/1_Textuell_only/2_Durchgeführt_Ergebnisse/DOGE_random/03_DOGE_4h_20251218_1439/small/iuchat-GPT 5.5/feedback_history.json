@@ -1,0 +1,31 @@
+[
+  {
+    "attempt": 1,
+    "response": "## Thought summary\n\nDOGE/USDT is still structurally bearish on the 4h chart. Price is trading below the SMA25, SMA50, SMA200 and below EMA50, showing that the broader trend remains down. The latest bounce from 0.12386 into 0.12952 is a relief move into resistance rather than a confirmed reversal.\n\nThe current price is sitting directly under the 4h SMA25 around 0.13078 and EMA26 around 0.13086, with prior rejection supply around 0.1315-0.1330. MACD histogram has recovered close to neutral, but MACD remains below the signal line and below zero, so momentum has not flipped bullish yet. RSI6 bounced sharply to 59, which makes DOGE short-term stretched after the recovery candle, while RSI12 and RSI24 remain below/near neutral.\n\nI prefer a short setup into the resistance cluster, using one entry near current price and one DCA entry into the 0.1316 resistance zone. The invalidation is above the recent rejection area and 4h EMA50 region, so the stop is placed at 0.13450. Targets are set toward the recent breakdown lows and liquidity zone at 0.12650, 0.12480 and 0.12200.\n\n## Signal\n\n```\n/place MT\nCoin: #DOGE/USDT\nLeverage: -1\nDirection: SHORT\nEntry: 1) 0.12952 2) 0.13165\nTarget: 1) 0.12650/35% 2) 0.12480/35% 3) 0.12200/30%\nTrigger-BE-Target: 1\nMoving-Stop-Loss: 0\nSL: 0.13450\nAmount: 1.86%\nConfirmation: 0\nForce Open: 0\nConviction: 0.62\n```",
+    "signal": "MT\nCoin: #DOGE/USDT\nLeverage: -1\nDirection: SHORT\nEntry: 1) 0.12952 2) 0.13165\nTarget: 1) 0.12650/35% 2) 0.12480/35% 3) 0.12200/30%\nTrigger-BE-Target: 1\nMoving-Stop-Loss: 0\nSL: 0.13450\nAmount: 1.86%\nConfirmation: 0\nForce Open: 0\nConviction: 0.62\n```",
+    "validation": {
+      "signal": "Coin: DOGE/USDT\nLeverage: 38x\nDirection: short\nEntry: [0.12952, 0.13165]\nTargets: [(0.1265, 35.0), (0.1248, 35.0), (0.122, 30.0)]\nStop loss: 0.1345\nPosition Size: 1.86%\n",
+      "overall_score_pct": 83.3,
+      "overall_rating": "EXCELLENT",
+      "trade_direction": "SHORT",
+      "stop_loss": "⚠️ STOP_LOSS: Stop loss quite tight (3.00%) - consider market volatility\n",
+      "stop_loss_score": 0.5,
+      "distance_pct": 3.0,
+      "entries": "✅ ENTRIES: Good entry spacing (max 1.6% gap)\n",
+      "entries_score": 1,
+      "max_gap_pct": 1.64,
+      "targets": "✅ TARGETS: Complete target allocation (100.0%)\n",
+      "targets_score": 1,
+      "total_allocation": 100.0,
+      "target_count": 3,
+      "progression_ok": 1,
+      "avg_entry": 0.13,
+      "stop_loss_risk_pct": 3.0,
+      "account_risk_pct": 2.12,
+      "weighted_risk_reward": 1.54,
+      "risk_reward_analysis": "  Target 0.1265: 3.13% gain, 1.04:1 R/R (35.0% allocation)\n  Target 0.1248: 4.43% gain, 1.48:1 R/R (35.0% allocation)\n  Target 0.122: 6.57% gain, 2.19:1 R/R (30.0% allocation)\n",
+      "recommendations": "• Signal shows good risk management and logic\n• Moderate account risk (2.1%) - acceptable for experienced traders\n"
+    },
+    "score": 83.3
+  }
+]

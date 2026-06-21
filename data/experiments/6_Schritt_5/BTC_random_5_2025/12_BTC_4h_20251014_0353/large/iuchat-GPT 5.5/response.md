@@ -1,0 +1,2 @@
+/no_signal MT
+Reason: BTC rejected from the 4h premium/FVG supply near 115.9k, but current price is already in mid-range discount above 111.5k liquidity with weak RR for a fresh short and no confirmed bullish reclaim for a long.

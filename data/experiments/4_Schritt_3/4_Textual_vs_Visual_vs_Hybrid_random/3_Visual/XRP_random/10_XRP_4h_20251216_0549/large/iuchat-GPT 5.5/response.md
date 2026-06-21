@@ -1,0 +1,2 @@
+/no_signal MT
+Reason: 4h XRP/USDT is in a strong bearish impulse with MACD/OBV confirming downside, but price is already extended below the lower Bollinger Band with RSI deeply oversold, making shorts poor R/R and longs unconfirmed.

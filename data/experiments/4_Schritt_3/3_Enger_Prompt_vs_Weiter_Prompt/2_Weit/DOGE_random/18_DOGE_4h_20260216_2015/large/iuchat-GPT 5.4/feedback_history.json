@@ -1,0 +1,31 @@
+[
+  {
+    "attempt": 1,
+    "response": "## Thought summary\n\nDOGE 4h is in a broader bearish structure versus the major trend averages, but the local move after the 0.0879 swing low was impulsive and then retraced sharply from 0.11755 into the 0.1015-0.0992 support cluster. Right now price is 0.10104, sitting almost exactly around the 50% retracement at 0.102725 and just above the 61.8% retracement at 0.099226. That zone is technically important because it is also close to the latest pivot low at 0.10157 and inside the higher timeframe bullish order block at 0.09916-0.11362.\n\nMomentum has clearly cooled after the vertical rally. On 4h, MACD histogram is negative and expanding lower, which confirms the pullback is still active. RSI12 recovered from overbought and is now around the high 40s, so momentum is neutral-to-soft rather than oversold. This means chasing long at market is not ideal, but fading too aggressively short into the 61.8% retracement and bullish order block is also lower quality unless support breaks decisively.\n\nThe moving averages are mixed but slightly constructive for a tactical bounce. Price is still above EMA50 0.10028 and has reclaimed it after the 0.09853 flush, while EMA5/12 remain above EMA26, even though they are rolling over. This usually fits a pullback-in-up-leg scenario rather than immediate trend continuation either way. Candles on the last few 4h bars show indecision around support, with repeated doji/spinning-top behavior after the dump, which suggests absorption rather than clean downside continuation.\n\nKey levels:\nSupport: 0.10028 EMA50, 0.09923 Fib 61.8, 0.09853 recent sweep low, then 0.09425 Fib 78.6\nResistance: 0.10273 Fib 50, 0.10622 Fib 38.2, 0.11055 Fib 23.6, then 0.11755 swing high\n\nBest setup is a mean-reversion long from support, not a short. The reason is simple: downside R from current price into the next strong support is limited, while upside toward 0.1062/0.1105 offers better reward if the retracement base holds. Entry should be layered near the current support band to avoid chasing. Stop should sit below the 0.09853 liquidity sweep and below the 61.8% retracement, but not so deep that the trade becomes structurally invalid only after the 78.6% test. A break below 0.0979 would imply the support cluster failed and the bounce thesis is wrong.\n\nPlan:\nLong entries around 0.1009 and 0.0994\nTargets at 0.1027, 0.1062, 0.1105\nStop loss 0.0978\nBreakeven after TP1\nConviction moderate because MACD is still bearish on 4h and this is a support-bounce setup, not a confirmed continuation breakout.\n\n## Signal\n\n```\n/place MT\nCoin: #DOGE/USDT\nLeverage: -1\nDirection: LONG\nEntry: 1) 0.1009 2) 0.0994\nTarget: 1) 0.1027/35% 2) 0.1062/40% 3) 0.1105/25%\nTrigger-BE-Target: 1\nMoving-Stop-Loss: 0\nSL: 0.0978\nAmount: 1.8%\nConfirmation: 0\nForce Open: 0\nConviction: 0.6\n```",
+    "signal": "MT\nCoin: #DOGE/USDT\nLeverage: -1\nDirection: LONG\nEntry: 1) 0.1009 2) 0.0994\nTarget: 1) 0.1027/35% 2) 0.1062/40% 3) 0.1105/25%\nTrigger-BE-Target: 1\nMoving-Stop-Loss: 0\nSL: 0.0978\nAmount: 1.8%\nConfirmation: 0\nForce Open: 0\nConviction: 0.6\n```",
+    "validation": {
+      "signal": "Coin: DOGE/USDT\nLeverage: 50x\nDirection: long\nEntry: [0.1009, 0.0994]\nTargets: [(0.1027, 35.0), (0.1062, 40.0), (0.1105, 25.0)]\nStop loss: 0.0978\nPosition Size: 1.8000000000000003%\n",
+      "overall_score_pct": 83.3,
+      "overall_rating": "EXCELLENT",
+      "trade_direction": "LONG",
+      "stop_loss": "⚠️ STOP_LOSS: Stop loss quite tight (2.35%) - consider market volatility\n",
+      "stop_loss_score": 0.5,
+      "distance_pct": 2.35,
+      "entries": "✅ ENTRIES: Good entry spacing (max 1.5% gap)\n",
+      "entries_score": 1,
+      "max_gap_pct": 1.51,
+      "targets": "✅ TARGETS: Complete target allocation (100.0%)\n",
+      "targets_score": 1,
+      "total_allocation": 100.0,
+      "target_count": 3,
+      "progression_ok": 1,
+      "avg_entry": 0.1,
+      "stop_loss_risk_pct": 2.35,
+      "account_risk_pct": 2.11,
+      "weighted_risk_reward": 2.51,
+      "risk_reward_analysis": "  Target 0.1027: 2.55% gain, 1.09:1 R/R (35.0% allocation)\n  Target 0.1062: 6.04% gain, 2.57:1 R/R (40.0% allocation)\n  Target 0.1105: 10.33% gain, 4.4:1 R/R (25.0% allocation)\n",
+      "recommendations": "• Signal shows good risk management and logic\n• Moderate account risk (2.1%) - acceptable for experienced traders\n"
+    },
+    "score": 83.3
+  }
+]

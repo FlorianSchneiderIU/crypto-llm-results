@@ -1,0 +1,25 @@
+{
+  "trading_pair": "DOGE/USDT",
+  "confluence_pairs": [],
+  "timeframe": "4h",
+  "timeframes": [
+    "4h"
+  ],
+  "timestamp": 1768377600,
+  "num_bars_download": 250,
+  "num_bars_prompt": 50,
+  "scenario_name": "setup_C_mean_reversion",
+  "scenario_description": "Scanner-selected Mean Reversion setup. Pair=DOGE/USDT, timeframe=4h, setup_id=C_SHORT, direction=SHORT, setup_candle_time=2026-01-14 04:00:00, scanner_close=0.14847.",
+  "current_price": 0.14595,
+  "created_at": "2026-06-07T21:41:55.839236+00:00",
+  "data_start": "2026-01-06T04:00:00",
+  "data_end": "2026-01-14T08:00:00",
+  "per_timeframe": {
+    "4h": {
+      "data_start": "2026-01-06T04:00:00",
+      "data_end": "2026-01-14T08:00:00",
+      "current_price": 0.14595,
+      "bars_prompt": 50
+    }
+  }
+}

@@ -1,0 +1,2 @@
+/no_signal MT
+Reason: BTC/USDT 4h is in a broader bullish structure, but current momentum is deteriorating after an overbought extension: RSI rejected from overbought, MACD has crossed bearish with red histogram, price is compressing near short-term EMA support, and OBV is no longer expanding cleanly. Longing here has poor R:R into nearby 96.6k-97.8k resistance, while shorting directly into higher-timeframe support and trend strength is also unfavorable.

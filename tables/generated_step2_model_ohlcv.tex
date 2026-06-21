@@ -1,0 +1,21 @@
+\begin{table*}[!t]
+\centering
+\small
+\caption{Model performance for the \texttt{ohlcv} representation only. Zero-PnL metric rows are included.}
+\label{tab:generated_step2_model_ohlcv}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lrrrrrr}
+\hline
+\textbf{Model} & \textbf{n} & \textbf{Win (\%)} & \textbf{Net trade PnL mean (\%)} & \textbf{Net account PnL sum (\%)} & \textbf{PF} & \textbf{Mean max DD (\%)} \\
+\hline
+GPT-5.4 & 56 & 60.7 & 14.17 & 16.81 & 1.54 & -54.83 \\
+Qwen 3.5 & 93 & 57.0 & 11.55 & 19.49 & 1.23 & -73.52 \\
+GPT-5.5 & 97 & 53.6 & 0.37 & 2.79 & 1.05 & -61.14 \\
+Claude Opus 4.8 & 98 & 55.1 & -1.61 & -5.20 & 0.91 & -58.70 \\
+Claude Opus 4.7 & 99 & 46.5 & -3.23 & -2.94 & 0.95 & -55.30 \\
+Mistral Medium & 94 & 47.9 & -4.24 & -11.57 & 0.87 & -61.84 \\
+Gemini 3.1 Pro & 100 & 47.0 & -19.68 & -43.71 & 0.66 & -83.46 \\
+\hline
+\end{tabular}
+\end{adjustbox}
+\end{table*}

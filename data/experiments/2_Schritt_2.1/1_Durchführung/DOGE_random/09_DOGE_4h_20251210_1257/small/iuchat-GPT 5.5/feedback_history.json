@@ -1,0 +1,31 @@
+[
+  {
+    "attempt": 1,
+    "response": "## Thought summary\n\nDOGE/USDT on the 4h chart is showing a constructive pullback after the impulsive move from the 0.1405 area into the 0.1531 resistance zone. Price has retraced back into the EMA cluster around 0.1440-0.1460, with current price at 0.14518 sitting close to EMA12 and above EMA26/EMA50. This makes the current area a potential bullish retest zone rather than a clean breakdown.\n\nThe 4h MACD remains above the zero line and above signal, so momentum is still technically bullish, although histogram has started cooling after the spike. RSI12 has reset from overbought above 70 back to 53, which supports a long continuation setup because the market is no longer overheated. The main risk is that DOGE is still trading below the 4h SMA200 near 0.1543, so this is a tactical continuation long into resistance rather than a full trend reversal trade.\n\nVolume confirms the breakout attempt: the push into 0.1508-0.1531 came with elevated volume, while the retrace has been less aggressive. The invalidation level is below the recent breakout base and below the 0.1402-0.1410 support zone. If price loses that area, the bullish retest idea is invalidated.\n\nStrategy: long retest / continuation setup.\nEntries: first entry at current market area 0.14518, second entry at 0.14320 to catch a deeper pullback into the EMA/SMA support cluster.\nTargets: 0.14790, 0.15090, 0.15310, 0.15580.\nStop loss: 0.13920, below the local support structure.\nConviction: 0.62, so amount is 1.86% of equity.\n\n## Signal\n\n```\n/place MT\nCoin: #DOGE/USDT\nLeverage: -1\nDirection: LONG\nEntry: 1) 0.14518 2) 0.14320\nTarget: 1) 0.14790/30% 2) 0.15090/30% 3) 0.15310/25% 4) 0.15580/15%\nTrigger-BE-Target: 1\nMoving-Stop-Loss: 0\nSL: 0.13920\nAmount: 1.86%\nConfirmation: 0\nForce Open: 0\nConviction: 0.62\n```",
+    "signal": "MT\nCoin: #DOGE/USDT\nLeverage: -1\nDirection: LONG\nEntry: 1) 0.14518 2) 0.14320\nTarget: 1) 0.14790/30% 2) 0.15090/30% 3) 0.15310/25% 4) 0.15580/15%\nTrigger-BE-Target: 1\nMoving-Stop-Loss: 0\nSL: 0.13920\nAmount: 1.86%\nConfirmation: 0\nForce Open: 0\nConviction: 0.62\n```",
+    "validation": {
+      "signal": "Coin: DOGE/USDT\nLeverage: 31x\nDirection: long\nEntry: [0.14518, 0.1432]\nTargets: [(0.1479, 30.0), (0.1509, 30.0), (0.1531, 25.0), (0.1558, 15.0)]\nStop loss: 0.1392\nPosition Size: 1.86%\n",
+      "overall_score_pct": 100.0,
+      "overall_rating": "EXCELLENT",
+      "trade_direction": "LONG",
+      "stop_loss": "✅ STOP_LOSS: Stop loss distance reasonable (3.46%)\n",
+      "stop_loss_score": 1,
+      "distance_pct": 3.46,
+      "entries": "✅ ENTRIES: Good entry spacing (max 1.4% gap)\n",
+      "entries_score": 1,
+      "max_gap_pct": 1.38,
+      "targets": "✅ TARGETS: Complete target allocation (100.0%)\n",
+      "targets_score": 1,
+      "total_allocation": 100.0,
+      "target_count": 4,
+      "progression_ok": 1,
+      "avg_entry": 0.14,
+      "stop_loss_risk_pct": 3.46,
+      "account_risk_pct": 2.0,
+      "weighted_risk_reward": 1.42,
+      "risk_reward_analysis": "  Target 0.1479: 2.57% gain, 0.74:1 R/R (30.0% allocation)\n  Target 0.1509: 4.65% gain, 1.34:1 R/R (30.0% allocation)\n  Target 0.1531: 6.18% gain, 1.79:1 R/R (25.0% allocation)\n  Target 0.1558: 8.05% gain, 2.33:1 R/R (15.0% allocation)\n",
+      "recommendations": "• Signal shows good risk management and logic\n• Conservative account risk (2.0%) - good risk management\n"
+    },
+    "score": 100.0
+  }
+]

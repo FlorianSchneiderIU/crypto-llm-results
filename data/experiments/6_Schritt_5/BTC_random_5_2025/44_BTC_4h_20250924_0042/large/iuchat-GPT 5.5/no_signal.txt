@@ -1,0 +1,2 @@
+/no_signal MT
+Reason: BTC is in deep discount after sell-side liquidity was swept, but 4h structure remains bearish with no bullish CHoCH/displacement; shorting here is late into support and longing lacks confirmation.

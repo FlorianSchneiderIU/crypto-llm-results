@@ -1,0 +1,31 @@
+[
+  {
+    "attempt": 1,
+    "response": "## Thought summary\n\nBTC 4h remains structurally bullish above EMA26, EMA50, SMA50 and SMA200, but the latest candles show short-term exhaustion after the rejection from 97958.2. Price has lost the Fib 23.6% area at 95918.8 and is currently trading below EMA5/EMA12, while MACD histogram has turned negative. That makes chasing a long at current price unattractive.\n\nThe better setup is a pullback long into the higher-timeframe demand cluster. The first entry is placed near the Fib 38.2%, pivot-low cluster and EMA26 around 94580. The second entry is near Fib 50% at 93640. The third entry is near the lower part of the bullish order-block / Fib 61.8% reaction zone around 92720. Stop loss is below the bullish OB base and below Fib 61.8%, at 92240.\n\nTargets are set back into the lost Fib 23.6% level, then the upper rejection zone, then the prior swing high. This is a trend-continuation pullback setup, not a market chase. Conviction is moderate because short-term momentum is bearish, but the trade aligns with the broader 4h bullish structure.\n\n## Signal\n\n```\n/place MT\nCoin: #BTC/USDT\nLeverage: -1\nDirection: LONG\nEntry: 1) 94580 2) 93640 3) 92720\nTarget: 1) 95920/20% 2) 97180/35% 3) 97950/45%\nTrigger-BE-Target: 1\nMoving-Stop-Loss: 0\nSL: 92240\nAmount: 1.86%\nConfirmation: 0\nForce Open: 0\nConviction: 0.62\n```",
+    "signal": "MT\nCoin: #BTC/USDT\nLeverage: -1\nDirection: LONG\nEntry: 1) 94580 2) 93640 3) 92720\nTarget: 1) 95920/20% 2) 97180/35% 3) 97950/45%\nTrigger-BE-Target: 1\nMoving-Stop-Loss: 0\nSL: 92240\nAmount: 1.86%\nConfirmation: 0\nForce Open: 0\nConviction: 0.62\n```",
+    "validation": {
+      "signal": "Coin: BTC/USDT\nLeverage: 85x\nDirection: long\nEntry: [94580.0, 93640.0, 92720.0]\nTargets: [(95920.0, 20.0), (97180.0, 35.0), (97950.0, 45.0)]\nStop loss: 92240.0\nPosition Size: 1.86%\n",
+      "overall_score_pct": 83.3,
+      "overall_rating": "EXCELLENT",
+      "trade_direction": "LONG",
+      "stop_loss": "⚠️ STOP_LOSS: Stop loss quite tight (1.50%) - consider market volatility\n",
+      "stop_loss_score": 0.5,
+      "distance_pct": 1.5,
+      "entries": "✅ ENTRIES: Good entry spacing (max 1.0% gap)\n",
+      "entries_score": 1,
+      "max_gap_pct": 1.0,
+      "targets": "✅ TARGETS: Complete target allocation (100.0%)\n",
+      "targets_score": 1,
+      "total_allocation": 100.0,
+      "target_count": 3,
+      "progression_ok": 1,
+      "avg_entry": 93646.67,
+      "stop_loss_risk_pct": 1.5,
+      "account_risk_pct": 2.37,
+      "weighted_risk_reward": 2.58,
+      "risk_reward_analysis": "  Target 95920.0: 2.43% gain, 1.62:1 R/R (20.0% allocation)\n  Target 97180.0: 3.77% gain, 2.51:1 R/R (35.0% allocation)\n  Target 97950.0: 4.6% gain, 3.06:1 R/R (45.0% allocation)\n",
+      "recommendations": "• Signal shows good risk management and logic\n• Moderate account risk (2.4%) - acceptable for experienced traders\n"
+    },
+    "score": 83.3
+  }
+]

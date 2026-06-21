@@ -1,0 +1,31 @@
+[
+  {
+    "attempt": 1,
+    "response": "## Reasoning\n\nDOGE/USDT is still trading inside a broader 4h bearish order-flow environment. The full chart shows a clear sequence of lower highs and lower lows from the January highs, with price still below the larger moving averages and below the prior breakdown zones. The sharp move into 0.07990 looks like a sell-side liquidity sweep/capitulation event, followed by a relief displacement into 0.10210. However, that bounce has not produced a confirmed bullish market structure shift on the 4h chart.\n\nCurrent price is near 0.09531, sitting around the 50% retracement of the 0.11055 to 0.07990 swing and close to short-term support. That makes a market short unattractive here because price is not in premium and is close to local sell-side liquidity. A better Smart Money setup is to wait for price to retrace upward into the 0.09884 to 0.10020 area, where it would raid the recent buy-side liquidity above 0.09881/0.09945 and trade into the bearish order block / supply region.\n\nThe short setup is therefore based on selling a premium retracement into overhead liquidity and supply, not shorting directly at current support. Invalidation is above the local relief high at 0.10210, because acceptance above that level would weaken the bearish continuation thesis and suggest price wants to rebalance higher into 0.1033-0.1047.\n\n## Thought summary\n\nOn the 4h chart, DOGE remains structurally bearish despite the strong reaction from 0.07990. The broader chart shows lower highs and lower lows, while price is still below SMA50, SMA200 and EMA50, confirming that higher-timeframe order flow remains bearish. The 0.07990 low was likely a sell-side liquidity raid with capitulation volume, but the follow-up rally stalled at 0.10210 and has since created lower highs around 0.09945 and 0.09881.\n\nThe current price at 0.09531 is too low to short directly because it is near short-term support and around the 50% Fibonacci level. For that reason, the higher-quality SMC trade is a limit short into premium, specifically around 0.09884 and 0.10020. This area aligns with the 38.2% Fibonacci retracement, recent buy-side liquidity, and the lower boundary of bearish supply/order-block territory. If price retraces into that zone, it can sweep late longs and breakout buyers before continuing lower.\n\nThe stop loss is placed at 0.10265, above the 0.10210 local structural high. If DOGE accepts above that level, the bearish continuation setup is invalidated because price would have reclaimed the local range high and could continue into the larger bearish order block near 0.1033-0.1047.\n\nTargets are liquidity-based. TP1 is near 0.09525, around the current equilibrium/support area. TP2 is 0.09161, the Fib 61.8% level and next sell-side liquidity zone. TP3 is 0.08646, the Fib 78.6% level. TP4 is 0.08020, just above the major 0.07990 capitulation low, where sell-side liquidity sits.\n\nConviction is moderate at 0.62 because the macro 4h structure favors shorts, but the recent 0.07990 sweep created a potential relief-bounce environment. Therefore, the signal avoids forcing a market entry and only shorts from premium.\n\n## Signal\n\n```\n/place MT\nCoin: #DOGE/USDT\nLeverage: -1\nDirection: SHORT\nEntry: 1) 0.09884 2) 0.10020\nTarget: 1) 0.09525/30% 2) 0.09161/30% 3) 0.08646/25% 4) 0.08020/15%\nTrigger-BE-Target: 1\nMoving-Stop-Loss: 0\nSL: 0.10265\nAmount: 1.86%\nConfirmation: 0\nForce Open: 0\nConviction: 0.62\n```",
+    "signal": "MT\nCoin: #DOGE/USDT\nLeverage: -1\nDirection: SHORT\nEntry: 1) 0.09884 2) 0.10020\nTarget: 1) 0.09525/30% 2) 0.09161/30% 3) 0.08646/25% 4) 0.08020/15%\nTrigger-BE-Target: 1\nMoving-Stop-Loss: 0\nSL: 0.10265\nAmount: 1.86%\nConfirmation: 0\nForce Open: 0\nConviction: 0.62\n```",
+    "validation": {
+      "signal": "Coin: DOGE/USDT\nLeverage: 35x\nDirection: short\nEntry: [0.09884, 0.1002]\nTargets: [(0.09525, 30.0), (0.09161, 30.0), (0.08646, 25.0), (0.0802, 15.0)]\nStop loss: 0.10265\nPosition Size: 1.86%\n",
+      "overall_score_pct": 100.0,
+      "overall_rating": "EXCELLENT",
+      "trade_direction": "SHORT",
+      "stop_loss": "✅ STOP_LOSS: Stop loss distance reasonable (3.15%)\n",
+      "stop_loss_score": 1,
+      "distance_pct": 3.15,
+      "entries": "✅ ENTRIES: Good entry spacing (max 1.4% gap)\n",
+      "entries_score": 1,
+      "max_gap_pct": 1.38,
+      "targets": "✅ TARGETS: Complete target allocation (100.0%)\n",
+      "targets_score": 1,
+      "total_allocation": 100.0,
+      "target_count": 4,
+      "progression_ok": 1,
+      "avg_entry": 0.1,
+      "stop_loss_risk_pct": 3.15,
+      "account_risk_pct": 2.05,
+      "weighted_risk_reward": 3.14,
+      "risk_reward_analysis": "  Target 0.09525: 4.29% gain, 1.36:1 R/R (30.0% allocation)\n  Target 0.09161: 7.95% gain, 2.53:1 R/R (30.0% allocation)\n  Target 0.08646: 13.12% gain, 4.17:1 R/R (25.0% allocation)\n  Target 0.0802: 19.41% gain, 6.17:1 R/R (15.0% allocation)\n",
+      "recommendations": "• Signal shows good risk management and logic\n• Moderate account risk (2.0%) - acceptable for experienced traders\n"
+    },
+    "score": 100.0
+  }
+]

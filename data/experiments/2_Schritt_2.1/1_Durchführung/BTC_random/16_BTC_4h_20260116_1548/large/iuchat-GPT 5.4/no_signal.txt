@@ -1,0 +1,2 @@
+/no_signal MT
+Reason: 4h trend remains bullish above SMA200 but short-term momentum has rolled over hard; price is sitting directly on the 38.2% fib and near pivot support while MACD histogram is accelerating bearish, so R:R is not favorable for either clean long continuation or clean short breakdown here.

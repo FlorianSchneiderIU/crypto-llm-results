@@ -1,0 +1,31 @@
+[
+  {
+    "attempt": 1,
+    "response": "## Thought summary\n\nETH/USDT on the 4h chart is in a short-term recovery structure from the 1911.11 swing low, with price still holding above EMA12, EMA26, EMA50 and SMA200. The current pullback is occurring after a rejection from the 2088-2090 resistance zone, which aligns with the Fib 38.2% retracement and the reported strong resistance rejection. That makes immediate upside continuation less clean, but the broader 4h structure remains constructive as long as ETH holds above the 1989.20 pivot low.\n\nThe preferred setup is a pullback long into the 2032-2009 support area. This zone has confluence from the recent bullish order block at 2008.90-2086.00, Fib 61.8% around 2021.06, EMA12 near 2027, EMA26 near 2015 and EMA50 near 2008. The invalidation is below 1989.20, because losing that level would break the recent higher-low structure and likely open a move back toward 1972 or lower.\n\nTargets are placed at 2055.00 first, which is the Fib 50% area and close to the recent pivot region, then 2088.50 at the major rejection/Fib 38.2% resistance, and finally 2131.00 at Fib 23.6% if momentum expands. Because the setup is valid but not extremely high conviction due to the recent 2090 rejection and slowing MACD histogram, conviction is moderate at 0.60, giving an amount of 1.8%.\n\n## Signal\n\n```\n/place MT\nCoin: #ETH/USDT\nLeverage: -1\nDirection: LONG\nEntry: 1) 2032.5 2) 2021.1 3) 2009.2\nTarget: 1) 2055/45% 2) 2088.5/40% 3) 2131/15%\nTrigger-BE-Target: 1\nMoving-Stop-Loss: 0\nSL: 1983.5\nAmount: 1.8%\nConfirmation: 0\nForce Open: 0\nConviction: 0.6\n```",
+    "signal": "MT\nCoin: #ETH/USDT\nLeverage: -1\nDirection: LONG\nEntry: 1) 2032.5 2) 2021.1 3) 2009.2\nTarget: 1) 2055/45% 2) 2088.5/40% 3) 2131/15%\nTrigger-BE-Target: 1\nMoving-Stop-Loss: 0\nSL: 1983.5\nAmount: 1.8%\nConfirmation: 0\nForce Open: 0\nConviction: 0.6\n```",
+    "validation": {
+      "signal": "Coin: ETH/USDT\nLeverage: 60x\nDirection: long\nEntry: [2032.5, 2021.1, 2009.2]\nTargets: [(2055.0, 45.0), (2088.5, 40.0), (2131.0, 15.0)]\nStop loss: 1983.5\nPosition Size: 1.8000000000000003%\n",
+      "overall_score_pct": 83.3,
+      "overall_rating": "EXCELLENT",
+      "trade_direction": "LONG",
+      "stop_loss": "⚠️ STOP_LOSS: Stop loss quite tight (1.85%) - consider market volatility\n",
+      "stop_loss_score": 0.5,
+      "distance_pct": 1.85,
+      "entries": "✅ ENTRIES: Good entry spacing (max 0.6% gap)\n",
+      "entries_score": 1,
+      "max_gap_pct": 0.59,
+      "targets": "✅ TARGETS: Complete target allocation (100.0%)\n",
+      "targets_score": 1,
+      "total_allocation": 100.0,
+      "target_count": 3,
+      "progression_ok": 1,
+      "avg_entry": 2020.93,
+      "stop_loss_risk_pct": 1.85,
+      "account_risk_pct": 2.0,
+      "weighted_risk_reward": 1.57,
+      "risk_reward_analysis": "  Target 2055.0: 1.69% gain, 0.91:1 R/R (45.0% allocation)\n  Target 2088.5: 3.34% gain, 1.8:1 R/R (40.0% allocation)\n  Target 2131.0: 5.45% gain, 2.94:1 R/R (15.0% allocation)\n",
+      "recommendations": "• Signal shows good risk management and logic\n• Conservative account risk (2.0%) - good risk management\n"
+    },
+    "score": 83.3
+  }
+]

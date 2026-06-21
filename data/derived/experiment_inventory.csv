@@ -1,0 +1,7 @@
+experiment,label,attempts,unique_cases,models,details,metrics,fee_metrics,signals,no_signal,error
+step1,Repeated-decision consistency,763,5,9,"large,ohlcv,small",763,763,763,0,0
+step2_1,Representation/model benchmark,2100,100,7,"large,ohlcv,small",1900,1900,1927,165,8
+step2_2_1,Setup-conditioned cases,140,100,3,large,134,134,138,2,0
+step3_1,Modality ablation,300,100,1,large,288,288,295,5,0
+step3_2,Prompt-style comparison,800,100,7,large,722,722,734,61,5
+step5,Temporal robustness,1200,400,3,large,1126,1126,1144,54,2

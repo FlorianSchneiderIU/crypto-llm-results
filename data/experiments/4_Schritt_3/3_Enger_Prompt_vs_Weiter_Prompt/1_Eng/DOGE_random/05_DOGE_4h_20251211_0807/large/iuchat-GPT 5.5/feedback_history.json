@@ -1,0 +1,31 @@
+[
+  {
+    "attempt": 1,
+    "response": "## Thought summary\n\nDOGE/USDT is structurally bearish on the 4h chart after the move into the 0.15316 high failed to sustain above the prior supply area and then displaced sharply lower. The latest selloff broke back through 0.1460, 0.14459 and the 0.13942 pivot low, which turns those levels into potential bearish mitigation zones rather than clean support.\n\nFrom a Smart Money perspective, price has already taken internal sell-side liquidity near 0.1372, but there is no confirmed bullish market structure shift yet. The current candles show hesitation/hammer-type rejection, but they are still trading below the broken 0.13942 structure level and below the short-term moving averages. That makes an immediate long too early.\n\nThe better setup is a bearish retracement short into the imbalance / broken support zone between 0.1438 and 0.1468. This area aligns with the prior breakdown range, the 0.1441 equilibrium area, the 0.14628 Fibonacci level, and the lower edge of previous supply. If price retraces there, it offers a better premium entry for continuation toward the next sell-side liquidity pools.\n\nInvalidation is above 0.15065, beyond the recent 0.15032 liquidity wick. If price reclaims that area, the bearish displacement is no longer clean. Targets are placed at the broken 0.13942 pivot, the recent 0.13717 low, the 0.13483 external liquidity low, and the next lower liquidity pocket around 0.13200.\n\n## Signal\n\n```\n/place MT\nCoin: #DOGE/USDT\nLeverage: -1\nDirection: SHORT\nEntry: 1) 0.1438 2) 0.1452 3) 0.1468\nTarget: 1) 0.13942/20% 2) 0.13717/30% 3) 0.13483/30% 4) 0.132/20%\nTrigger-BE-Target: 1\nMoving-Stop-Loss: 0\nSL: 0.15065\nAmount: 1.8%\nConfirmation: 0\nForce Open: 0\nConviction: 0.6\n```",
+    "signal": "MT\nCoin: #DOGE/USDT\nLeverage: -1\nDirection: SHORT\nEntry: 1) 0.1438 2) 0.1452 3) 0.1468\nTarget: 1) 0.13942/20% 2) 0.13717/30% 3) 0.13483/30% 4) 0.132/20%\nTrigger-BE-Target: 1\nMoving-Stop-Loss: 0\nSL: 0.15065\nAmount: 1.8%\nConfirmation: 0\nForce Open: 0\nConviction: 0.6\n```",
+    "validation": {
+      "signal": "Coin: DOGE/USDT\nLeverage: 29x\nDirection: short\nEntry: [0.1438, 0.1452, 0.1468]\nTargets: [(0.13942, 20.0), (0.13717, 30.0), (0.13483, 30.0), (0.132, 20.0)]\nStop loss: 0.15065\nPosition Size: 1.8000000000000003%\n",
+      "overall_score_pct": 100.0,
+      "overall_rating": "EXCELLENT",
+      "trade_direction": "SHORT",
+      "stop_loss": "✅ STOP_LOSS: Stop loss distance reasonable (3.71%)\n",
+      "stop_loss_score": 1,
+      "distance_pct": 3.71,
+      "entries": "✅ ENTRIES: Good entry spacing (max 1.1% gap)\n",
+      "entries_score": 1,
+      "max_gap_pct": 1.1,
+      "targets": "✅ TARGETS: Complete target allocation (100.0%)\n",
+      "targets_score": 1,
+      "total_allocation": 100.0,
+      "target_count": 4,
+      "progression_ok": 1,
+      "avg_entry": 0.15,
+      "stop_loss_risk_pct": 3.71,
+      "account_risk_pct": 1.93,
+      "weighted_risk_reward": 1.74,
+      "risk_reward_analysis": "  Target 0.13942: 4.02% gain, 1.09:1 R/R (20.0% allocation)\n  Target 0.13717: 5.57% gain, 1.5:1 R/R (30.0% allocation)\n  Target 0.13483: 7.18% gain, 1.94:1 R/R (30.0% allocation)\n  Target 0.132: 9.13% gain, 2.46:1 R/R (20.0% allocation)\n",
+      "recommendations": "• Signal shows good risk management and logic\n• Conservative account risk (1.9%) - good risk management\n"
+    },
+    "score": 100.0
+  }
+]

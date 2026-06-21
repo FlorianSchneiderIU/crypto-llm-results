@@ -1,0 +1,19 @@
+\begin{table*}[!t]
+\centering
+\small
+\caption{Temporal robustness performance by model and model-specific cutoff group. Models with unknown cutoffs are labelled explicitly.}
+\label{tab:generated_step5_cutoff_model}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lrrrrrr}
+\hline
+\textbf{Model} & \textbf{Cutoff group} & \textbf{n} & \textbf{Win (\%)} & \textbf{Net trade PnL mean (\%)} & \textbf{Net account PnL sum (\%)} & \textbf{PF} \\
+\hline
+Claude Opus 4.8 & Post-cutoff & 155 & 50.3 & 7.81 & 21.61 & 1.29 \\
+Claude Opus 4.8 & Pre-cutoff & 241 & 46.5 & -0.34 & -0.64 & 1.00 \\
+GPT-5.5 & Post-cutoff & 222 & 46.8 & 14.31 & 57.00 & 1.56 \\
+GPT-5.5 & Pre-cutoff & 159 & 43.4 & 7.75 & 24.18 & 1.31 \\
+Qwen 3.5 & Post-cutoff (unknown cutoff) & 349 & 54.4 & 10.10 & 61.77 & 1.21 \\
+\hline
+\end{tabular}
+\end{adjustbox}
+\end{table*}

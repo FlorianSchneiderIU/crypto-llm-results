@@ -1,0 +1,2 @@
+/no_signal MT
+Reason: ETH is extended into fresh 4h breakout highs with RSI6 at 86.3 and price at upper Bollinger expansion, while no confirmed pullback/retest entry or clean short reversal structure is present, so risk-reward is unfavorable for a standalone signal

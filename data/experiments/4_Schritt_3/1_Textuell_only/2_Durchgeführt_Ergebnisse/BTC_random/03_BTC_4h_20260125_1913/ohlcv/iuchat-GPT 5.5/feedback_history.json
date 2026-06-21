@@ -1,0 +1,31 @@
+[
+  {
+    "attempt": 1,
+    "response": "## Thought summary\n\nBTC/USDT is showing clear 4h bearish continuation structure. The market has been printing lower highs and lower lows from the 95.6k area, then failed multiple recovery attempts around 89.8k-91.2k. The latest 4h candle is the key signal: price broke below the prior support cluster around 88.1k-88.8k and also undercut the previous 87.2k wick low, closing near the candle low at 86,493.7 on elevated volume. That makes the breakdown technically valid on the 4h timeframe.\n\nBecause the move is already extended, I do not want maximum conviction, but the high-volume support break favors short continuation or selling a retest. The entries are structured as a short from current price with additional entries into the broken support retest zones. The stop is placed above the failed-breakdown invalidation area around 89.2k. Targets are staged below the current breakdown low, using 86k first, then 85.2k, 84.05k and 82.8k as continuation levels.\n\n## Signal\n\n```\n/place MT\nCoin: #BTC/USDT\nLeverage: -1\nDirection: SHORT\nEntry: 1) 86493.7 2) 87267.2 3) 88135.2\nTarget: 1) 86020/30% 2) 85200/25% 3) 84050/25% 4) 82800/20%\nTrigger-BE-Target: 1\nMoving-Stop-Loss: 0\nSL: 89280\nAmount: 1.92%\nConfirmation: 0\nForce Open: 0\nConviction: 0.64\n```",
+    "signal": "MT\nCoin: #BTC/USDT\nLeverage: -1\nDirection: SHORT\nEntry: 1) 86493.7 2) 87267.2 3) 88135.2\nTarget: 1) 86020/30% 2) 85200/25% 3) 84050/25% 4) 82800/20%\nTrigger-BE-Target: 1\nMoving-Stop-Loss: 0\nSL: 89280\nAmount: 1.92%\nConfirmation: 0\nForce Open: 0\nConviction: 0.64\n```",
+    "validation": {
+      "signal": "Coin: BTC/USDT\nLeverage: 51x\nDirection: short\nEntry: [86493.7, 87267.2, 88135.2]\nTargets: [(86020.0, 30.0), (85200.0, 25.0), (84050.0, 25.0), (82800.0, 20.0)]\nStop loss: 89280.0\nPosition Size: 1.92%\n",
+      "overall_score_pct": 83.3,
+      "overall_rating": "EXCELLENT",
+      "trade_direction": "SHORT",
+      "stop_loss": "⚠️ STOP_LOSS: Stop loss quite tight (2.27%) - consider market volatility\n",
+      "stop_loss_score": 0.5,
+      "distance_pct": 2.27,
+      "entries": "✅ ENTRIES: Good entry spacing (max 1.0% gap)\n",
+      "entries_score": 1,
+      "max_gap_pct": 0.99,
+      "targets": "✅ TARGETS: Complete target allocation (100.0%)\n",
+      "targets_score": 1,
+      "total_allocation": 100.0,
+      "target_count": 4,
+      "progression_ok": 1,
+      "avg_entry": 87298.7,
+      "stop_loss_risk_pct": 2.27,
+      "account_risk_pct": 2.22,
+      "weighted_risk_reward": 1.32,
+      "risk_reward_analysis": "  Target 86020.0: 1.46% gain, 0.65:1 R/R (30.0% allocation)\n  Target 85200.0: 2.4% gain, 1.06:1 R/R (25.0% allocation)\n  Target 84050.0: 3.72% gain, 1.64:1 R/R (25.0% allocation)\n  Target 82800.0: 5.15% gain, 2.27:1 R/R (20.0% allocation)\n",
+      "recommendations": "• Signal shows good risk management and logic\n• Moderate account risk (2.2%) - acceptable for experienced traders\n"
+    },
+    "score": 83.3
+  }
+]

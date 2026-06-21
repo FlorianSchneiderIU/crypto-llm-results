@@ -1,0 +1,29 @@
+\begin{table*}[!t]
+\centering
+\small
+\caption{GPT-5.5 consensus and backtest outcome by market case and representation. This is descriptive and does not implement a consensus-filtered trading strategy.}
+\label{tab:generated_step1_consensus_performance}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lrrrrrrr}
+\hline
+\textbf{Test case} & \textbf{Detail} & \textbf{Runs} & \textbf{Majority} & \textbf{Consensus (\%)} & \textbf{Win (\%)} & \textbf{Net trade PnL mean (\%)} & \textbf{Net account PnL sum (\%)} \\
+\hline
+071\_XRP\_4h\_20260213\_1200 & large & 41 & SHORT & 100.0 & 0.0 & -107.81 & -81.60 \\
+071\_XRP\_4h\_20260213\_1200 & ohlcv & 41 & SHORT & 80.5 & 0.0 & -81.33 & -62.02 \\
+071\_XRP\_4h\_20260213\_1200 & small & 41 & SHORT & 92.7 & 0.0 & -105.37 & -77.13 \\
+09\_BTC\_4h\_20260203\_1240 & large & 43 & SHORT & 88.4 & 27.9 & -8.97 & -6.21 \\
+09\_BTC\_4h\_20260203\_1240 & ohlcv & 43 & SHORT & 97.7 & 27.9 & 9.63 & 7.75 \\
+09\_BTC\_4h\_20260203\_1240 & small & 43 & SHORT & 93.0 & 23.3 & 0.68 & 1.43 \\
+10\_XRP\_4h\_20250107\_0809 & large & 43 & SHORT & 69.8 & 67.4 & 54.66 & 39.69 \\
+10\_XRP\_4h\_20250107\_0809 & ohlcv & 44 & LONG & 97.7 & 0.0 & -79.15 & -67.72 \\
+10\_XRP\_4h\_20250107\_0809 & small & 43 & LONG & 93.0 & 46.5 & 47.90 & 38.41 \\
+72\_ETH\_4h\_20241221\_1629 & large & 41 & SHORT & 97.6 & 48.8 & 14.38 & 10.92 \\
+72\_ETH\_4h\_20241221\_1629 & ohlcv & 41 & SHORT & 100.0 & 4.9 & 0.61 & 0.50 \\
+72\_ETH\_4h\_20241221\_1629 & small & 40 & SHORT & 97.5 & 15.0 & 7.70 & 5.56 \\
+72\_XRP\_4h\_20250108\_1800 & large & 42 & SHORT & 64.3 & 35.7 & 25.44 & 18.69 \\
+72\_XRP\_4h\_20250108\_1800 & ohlcv & 41 & LONG & 75.6 & 85.4 & 94.41 & 69.79 \\
+72\_XRP\_4h\_20250108\_1800 & small & 41 & LONG & 68.3 & 85.4 & 91.16 & 63.81 \\
+\hline
+\end{tabular}
+\end{adjustbox}
+\end{table*}

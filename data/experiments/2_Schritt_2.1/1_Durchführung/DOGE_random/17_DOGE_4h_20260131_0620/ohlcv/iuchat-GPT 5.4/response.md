@@ -1,0 +1,2 @@
+/no_signal MT
+Reason: 4h structure is in a clear downtrend with repeated lower highs/lows, heavy sell-side volume, and price sitting near support without confirmed reversal edge, so risk/reward is unfavorable for both long and short here

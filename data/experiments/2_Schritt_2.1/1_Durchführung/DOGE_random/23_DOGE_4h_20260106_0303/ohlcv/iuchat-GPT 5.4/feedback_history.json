@@ -1,0 +1,31 @@
+[
+  {
+    "attempt": 1,
+    "response": "## Thought summary\n\nDOGE/USDT on the 4h is in a clear impulsive uptrend from the 0.11604 swing low into the 0.15452 local high. Structure is still bullish because the market has been printing higher highs and higher lows since Jan 1, and the current price at 0.15283 is trading very near the upper end of the recent range rather than breaking down from it.\n\nWhat I see on the 4h candles is a strong expansion leg from 0.1275 through 0.145 and then a consolidation under resistance around 0.1541-0.1545. That means momentum has not fully rolled over yet, but price is also no longer at a clean discount entry. The recent pullbacks found buyers around 0.14766, 0.1486 and 0.1492, which defines a near-term support band. Above, the repeated highs at 0.15410, 0.15417, 0.15431 and 0.15452 show a clear breakout trigger zone.\n\nVolume confirms the earlier impulse leg, but the last several candles show choppy compression below resistance, which is typically a continuation setup only if resistance breaks cleanly. Because current price is already close to resistance, a market long here has poor asymmetry. The better strategy is trend-following breakout continuation, not mean reversion and not a short against trend.\n\nFor a valid long, entry should be placed slightly above the resistance cluster so the trade only activates on acceptance above the range. If DOGE trades through 0.1547, it would confirm continuation beyond the multi-candle ceiling near 0.1545. Upside targets should then be placed at logical extension zones: first around 0.1585 for initial breakout follow-through, then 0.1625 as the next measured push, then 0.167 as a stronger trend extension. Stop loss should sit below the most relevant higher-low support shelf and below the recent sweep area, which is 0.14766-0.14860. A stop at 0.1469 gives enough invalidation room while clearly defining that the breakout failed and structure lost the immediate support band.\n\nConviction is moderate, not high, because the setup depends on breakout confirmation and price is already extended from the base. Using the sizing rule, amount should be 3% × conviction. With conviction 0.64, amount is 1.92%.\n\nEntries: 0.1547\nTargets: 0.1585, 0.1625, 0.167\nStop loss: 0.1469\n\n## Signal\n\n```\n/place MT\nCoin: #DOGE/USDT\nLeverage: -1\nDirection: LONG\nEntry: 1) 0.1547\nTarget: 1) 0.1585/40% 2) 0.1625/35% 3) 0.167/25%\nTrigger-BE-Target: 1\nMoving-Stop-Loss: 0\nSL: 0.1469\nAmount: 1.92%\nConfirmation: 0\nForce Open: 0\nConviction: 0.64\n```",
+    "signal": "MT\nCoin: #DOGE/USDT\nLeverage: -1\nDirection: LONG\nEntry: 1) 0.1547\nTarget: 1) 0.1585/40% 2) 0.1625/35% 3) 0.167/25%\nTrigger-BE-Target: 1\nMoving-Stop-Loss: 0\nSL: 0.1469\nAmount: 1.92%\nConfirmation: 0\nForce Open: 0\nConviction: 0.64\n```",
+    "validation": {
+      "signal": "Coin: DOGE/USDT\nLeverage: 19x\nDirection: long\nEntry: [0.1547]\nTargets: [(0.1585, 40.0), (0.1625, 35.0), (0.167, 25.0)]\nStop loss: 0.1469\nPosition Size: 1.92%\n",
+      "overall_score_pct": 83.3,
+      "overall_rating": "EXCELLENT",
+      "trade_direction": "LONG",
+      "stop_loss": "✅ STOP_LOSS: Stop loss distance reasonable (5.04%)\n",
+      "stop_loss_score": 1,
+      "distance_pct": 5.04,
+      "entries": "⚠️ ENTRIES: Single entry - less flexible than multiple entries\n",
+      "entries_score": 0.5,
+      "max_gap_pct": 0,
+      "targets": "✅ TARGETS: Complete target allocation (100.0%)\n",
+      "targets_score": 1,
+      "total_allocation": 100.0,
+      "target_count": 3,
+      "progression_ok": 1,
+      "avg_entry": 0.15,
+      "stop_loss_risk_pct": 5.04,
+      "account_risk_pct": 1.84,
+      "weighted_risk_reward": 0.94,
+      "risk_reward_analysis": "  Target 0.1585: 2.46% gain, 0.49:1 R/R (40.0% allocation)\n  Target 0.1625: 5.04% gain, 1.0:1 R/R (35.0% allocation)\n  Target 0.167: 7.95% gain, 1.58:1 R/R (25.0% allocation)\n",
+      "recommendations": "• Signal shows good risk management and logic\n• Conservative account risk (1.8%) - good risk management\n"
+    },
+    "score": 83.3
+  }
+]

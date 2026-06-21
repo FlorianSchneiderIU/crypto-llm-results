@@ -1,0 +1,20 @@
+\begin{table*}[!t]
+\centering
+\small
+\caption{Experiment inventory. Metric rows are observations with backtest metrics; fee metrics are the execution-cost-adjusted reruns used for PnL summaries.}
+\label{tab:generated_experiment_inventory}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lrrrrrrrrr}
+\hline
+\textbf{Experiment} & \textbf{Attempts} & \textbf{Cases} & \textbf{Models} & \textbf{Details} & \textbf{Metrics} & \textbf{Fee metrics} & \textbf{No signal} & \textbf{Error} & \textbf{Zero PnL} \\
+\hline
+Repeated-decision consistency & 763 & 5 & 9 & large, ohlcv, small & 763 & 763 & 0 & 0 & 309 \\
+Representation/model benchmark & 2100 & 100 & 7 & large, ohlcv, small & 1900 & 1900 & 165 & 8 & 224 \\
+Setup-conditioned cases & 140 & 100 & 3 & large & 134 & 134 & 2 & 0 & 29 \\
+Modality ablation & 300 & 100 & 1 & large & 288 & 288 & 5 & 0 & 72 \\
+Prompt-style comparison & 800 & 100 & 7 & large & 722 & 722 & 61 & 5 & 106 \\
+Temporal robustness & 1200 & 400 & 3 & large & 1126 & 1126 & 54 & 2 & 228 \\
+\hline
+\end{tabular}
+\end{adjustbox}
+\end{table*}

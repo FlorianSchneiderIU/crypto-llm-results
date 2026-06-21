@@ -1,0 +1,2 @@
+/no_signal MT
+Reason: 4h trend remains bearish with price below SMA25/50/200 and EMA50, bounce lacks volume confirmation, and current structure sits mid-range without favorable R:R for a standalone setup

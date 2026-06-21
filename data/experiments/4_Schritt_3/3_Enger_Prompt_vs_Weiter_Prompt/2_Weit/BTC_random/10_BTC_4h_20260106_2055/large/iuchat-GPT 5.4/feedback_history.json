@@ -1,0 +1,31 @@
+[
+  {
+    "attempt": 1,
+    "response": "## Thought summary\n\nBTC on 4h is in a broader bullish structure but currently in a short-term pullback after a local blow-off into 94798. Price is still materially above the 50/200 SMA and above the key higher-timeframe breakout region, so the dominant context remains bullish. The latest selloff to 91275 reclaimed strongly into 93748 and printed a strong bullish recovery candle, which confirms dip demand rather than a clean trend reversal.\n\nWhat I see on the 4h data:\nPrice is above sma25 91980.7, sma50 90144.0 and sma200 89277.7, which is bullish for trend structure. The fast EMAs are still stacked above the slower base trend averages, but the very short-term momentum has cooled because MACD is below signal and histogram is negative. That means trend is up, momentum is in a reset phase. In practice, this usually favors buying retracements into support rather than chasing highs or shorting directly into an uptrend.\n\nThe key levels are very clear:\n92917 is Fib 23.6 and has already acted as reclaim support after the rebound.\n91754 is Fib 38.2 and aligns closely with the intraday washout/recovery area.\n90866 to 91591 is a prior bullish order block and pivot support zone.\n94798 is the local swing high and primary upside magnet/resistance.\n\nRSI has reset from overbought conditions into the low 60s on the medium lookback and rebounded sharply from the selloff, which is constructive. The latest candle is a bullish engulfing/marubozu type recovery bar after a strong resistance rejection event one candle earlier. That sequence often marks a shakeout below support followed by trend continuation, especially when the reclaim closes back above Fib 23.6.\n\nVolume on the rebound is solid, but because MACD is still in a bearish crossover state, I do not want a market-chase entry at 93748 directly under the 94798 swing high. Best risk-adjusted setup is a pullback long into reclaimed support. The zone from 92900 down to 91800 gives a favorable blend of structural support, Fib confluence and post-squeeze trend continuation potential.\n\nStrategy decision:\nTrend-following long on pullback.\nPrimary entry near 92920, which is the 23.6% retracement and current reclaim shelf.\nSecond entry near 91820, around the 38.2% retracement and near deeper support.\nStop below 90866 pivot low and below the reclaimed support structure, with extra room for ATR noise. A stop at 90540 keeps it below the support cluster without being excessively loose.\nTargets should scale out before and into the prior high, then leave a smaller runner for breakout continuation.\n\nEntries, targets and risk:\nLong entries: 92920 and 91820\nTargets: 94280, 94780, 95880\nStop loss: 90540\n\nConviction is moderate, not maximum, because higher-timeframe trend is bullish but short-term momentum has not fully re-accelerated yet. I assign 0.68 conviction, so amount is 3% × 0.68 = 2.04%.\n\n## Signal\n\n```\n/place MT\nCoin: #BTC/USDT\nLeverage: -1\nDirection: LONG\nEntry: 1) 92920 2) 91820\nTarget: 1) 94280/40% 2) 94780/40% 3) 95880/20%\nTrigger-BE-Target: 1\nMoving-Stop-Loss: 0\nSL: 90540\nAmount: 2.04%\nConfirmation: 0\nForce Open: 0\nConviction: 0.68\n```",
+    "signal": "MT\nCoin: #BTC/USDT\nLeverage: -1\nDirection: LONG\nEntry: 1) 92920 2) 91820\nTarget: 1) 94280/40% 2) 94780/40% 3) 95880/20%\nTrigger-BE-Target: 1\nMoving-Stop-Loss: 0\nSL: 90540\nAmount: 2.04%\nConfirmation: 0\nForce Open: 0\nConviction: 0.68\n```",
+    "validation": {
+      "signal": "Coin: BTC/USDT\nLeverage: 59x\nDirection: long\nEntry: [92920.0, 91820.0]\nTargets: [(94280.0, 40.0), (94780.0, 40.0), (95880.0, 20.0)]\nStop loss: 90540.0\nPosition Size: 2.04%\n",
+      "overall_score_pct": 83.3,
+      "overall_rating": "EXCELLENT",
+      "trade_direction": "LONG",
+      "stop_loss": "⚠️ STOP_LOSS: Stop loss quite tight (1.98%) - consider market volatility\n",
+      "stop_loss_score": 0.5,
+      "distance_pct": 1.98,
+      "entries": "✅ ENTRIES: Good entry spacing (max 1.2% gap)\n",
+      "entries_score": 1,
+      "max_gap_pct": 1.2,
+      "targets": "✅ TARGETS: Complete target allocation (100.0%)\n",
+      "targets_score": 1,
+      "total_allocation": 100.0,
+      "target_count": 3,
+      "progression_ok": 1,
+      "avg_entry": 92370.0,
+      "stop_loss_risk_pct": 1.98,
+      "account_risk_pct": 2.38,
+      "weighted_risk_reward": 1.33,
+      "risk_reward_analysis": "  Target 94280.0: 2.07% gain, 1.04:1 R/R (40.0% allocation)\n  Target 94780.0: 2.61% gain, 1.32:1 R/R (40.0% allocation)\n  Target 95880.0: 3.8% gain, 1.92:1 R/R (20.0% allocation)\n",
+      "recommendations": "• Signal shows good risk management and logic\n• Moderate account risk (2.4%) - acceptable for experienced traders\n"
+    },
+    "score": 83.3
+  }
+]

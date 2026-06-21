@@ -1,0 +1,2 @@
+/no_signal MT
+Reason: 4h structure is range-bound after a high-volume selloff, with price trapped around 110k between nearby resistance 110.5k-111.2k and support 109.3k-108.6k, so there is no favorable standalone R:R setup at current levels

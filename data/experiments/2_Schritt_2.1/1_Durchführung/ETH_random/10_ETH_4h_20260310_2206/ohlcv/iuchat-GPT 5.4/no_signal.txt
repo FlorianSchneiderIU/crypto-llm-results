@@ -1,0 +1,2 @@
+/no_signal MT
+Reason: 4h structure is range-bound between roughly 1990 support and 2085 resistance, with price sitting mid-range near 2036 and no favorable R:R breakout or mean-reversion entry at current levels

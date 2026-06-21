@@ -1,0 +1,31 @@
+[
+  {
+    "attempt": 1,
+    "response": "## Reasoning\n\nBTC/USDT is in a clear 4h bearish institutional flow after the impulsive displacement from the 90.6k swing high into 75.7k. The break and close below the prior 81.1k support was a major bearish break of structure, supported by high volume, and the current bounce is still trading inside the bearish order-block/supply area rather than showing a confirmed bullish reversal.\n\nI do not want to short current price directly because BTC is still relatively low in the immediate range after a sell-side liquidity sweep. The higher-quality SMC setup is to wait for a retracement into the broken support / bearish mitigation zone around 81.4k to 83.1k, where trapped longs and late breakout buyers are likely to provide liquidity for continuation lower.\n\nInvalidation is above the bearish supply block and above the 84.6k pivot high. If BTC reclaims that zone, the bearish continuation thesis is weakened. Downside targets are placed at the recent bounce liquidity, then the sell-side liquidity around 77.1k, and finally the liquidation wick low around 75.7k.\n\n## Thought summary\n\nBTC 4h structure is bearish. Price created a strong displacement leg down from the 90,600.9 swing high and broke the previous 81,133.4 support with a large-volume bearish candle, which is a bearish BOS rather than a clean bullish accumulation signal. The move also swept sell-side liquidity into 75,702.8, but the following candles have not produced a convincing bullish change of character above 81.1k or 83.1k.\n\nFrom an SMC perspective, the preferred trade is not chasing short at current price, but selling a mitigation pullback into the bearish order-block / broken support zone. The 80,823.7 to 84,146.9 bearish order-block overlaps with the prior broken support area and the 61.8% to 50% retracement zone of the latest impulse. That makes 81,380 and 83,120 reasonable short entries, with the second entry closer to equilibrium and therefore the better institutional pricing.\n\nThe stop is placed at 84,780, above the 84,621.3 pivot high and above the main supply invalidation zone. If price trades above that level, the bearish mitigation idea is no longer valid. Targets are liquidity-based: first target near 79,250 where short-term bounce lows/highs may provide reaction liquidity, second target at 77,100 around the recent sell-side pool, and final target at 75,720 near the wick low / liquidation low.\n\nEntries: 81,380 and 83,120.\nTargets: 79,250, 77,100, 75,720.\nStop loss: 84,780.\nConviction: 0.62, so amount is 1.86%.\n\n## Signal\n\n```\n/place MT\nCoin: #BTC/USDT\nLeverage: -1\nDirection: SHORT\nEntry: 1) 81380 2) 83120\nTarget: 1) 79250/35% 2) 77100/35% 3) 75720/30%\nTrigger-BE-Target: 1\nMoving-Stop-Loss: 0\nSL: 84780\nAmount: 1.86%\nConfirmation: 0\nForce Open: 0\nConviction: 0.62\n```",
+    "signal": "MT\nCoin: #BTC/USDT\nLeverage: -1\nDirection: SHORT\nEntry: 1) 81380 2) 83120\nTarget: 1) 79250/35% 2) 77100/35% 3) 75720/30%\nTrigger-BE-Target: 1\nMoving-Stop-Loss: 0\nSL: 84780\nAmount: 1.86%\nConfirmation: 0\nForce Open: 0\nConviction: 0.62\n```",
+    "validation": {
+      "signal": "Coin: BTC/USDT\nLeverage: 39x\nDirection: short\nEntry: [81380.0, 83120.0]\nTargets: [(79250.0, 35.0), (77100.0, 35.0), (75720.0, 30.0)]\nStop loss: 84780.0\nPosition Size: 1.86%\n",
+      "overall_score_pct": 100.0,
+      "overall_rating": "EXCELLENT",
+      "trade_direction": "SHORT",
+      "stop_loss": "✅ STOP_LOSS: Stop loss distance reasonable (3.08%)\n",
+      "stop_loss_score": 1,
+      "distance_pct": 3.08,
+      "entries": "✅ ENTRIES: Good entry spacing (max 2.1% gap)\n",
+      "entries_score": 1,
+      "max_gap_pct": 2.14,
+      "targets": "✅ TARGETS: Complete target allocation (100.0%)\n",
+      "targets_score": 1,
+      "total_allocation": 100.0,
+      "target_count": 3,
+      "progression_ok": 1,
+      "avg_entry": 82250.0,
+      "stop_loss_risk_pct": 3.08,
+      "account_risk_pct": 2.23,
+      "weighted_risk_reward": 1.9,
+      "risk_reward_analysis": "  Target 79250.0: 3.65% gain, 1.19:1 R/R (35.0% allocation)\n  Target 77100.0: 6.26% gain, 2.04:1 R/R (35.0% allocation)\n  Target 75720.0: 7.94% gain, 2.58:1 R/R (30.0% allocation)\n",
+      "recommendations": "• Signal shows good risk management and logic\n• Moderate account risk (2.2%) - acceptable for experienced traders\n"
+    },
+    "score": 100.0
+  }
+]

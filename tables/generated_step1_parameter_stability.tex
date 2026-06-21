@@ -1,0 +1,19 @@
+\begin{table*}[!t]
+\centering
+\small
+\caption{Parameter stability for repeated GPT-5.5 calls under the \texttt{large} representation. Entry mean is the average of each signal's entry ladder, and only runs matching the majority direction are included.}
+\label{tab:generated_step1_parameter_stability}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lrrrrrr}
+\hline
+\textbf{Test case} & \textbf{n} & \textbf{Dir.} & \textbf{Entry mean} & \textbf{Entry CV (\%)} & \textbf{SL mean} & \textbf{SL CV (\%)} \\
+\hline
+071\_XRP\_4h\_20260213\_1200 & 41 & SHORT & 1.4120 & 0.47 & 1.4670 & 0.65 \\
+09\_BTC\_4h\_20260203\_1240 & 38 & SHORT & 80557.0978 & 1.34 & 83209.4737 & 1.81 \\
+10\_XRP\_4h\_20250107\_0809 & 30 & SHORT & 2.4777 & 0.36 & 2.5550 & 0.55 \\
+72\_ETH\_4h\_20241221\_1629 & 40 & SHORT & 3544.9040 & 1.18 & 3735.8125 & 2.19 \\
+72\_XRP\_4h\_20250108\_1800 & 27 & SHORT & 2.4317 & 0.52 & 2.5392 & 0.36 \\
+\hline
+\end{tabular}
+\end{adjustbox}
+\end{table*}

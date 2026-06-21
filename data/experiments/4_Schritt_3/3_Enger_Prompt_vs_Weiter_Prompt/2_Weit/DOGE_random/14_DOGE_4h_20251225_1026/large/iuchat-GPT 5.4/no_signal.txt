@@ -1,0 +1,2 @@
+/no_signal MT
+Reason: 4h structure is mixed-to-bearish with price below EMA50, MACD histogram negative, and current price sitting directly on 61.8% fib/support so R:R is poor for both breakout long and fresh short here

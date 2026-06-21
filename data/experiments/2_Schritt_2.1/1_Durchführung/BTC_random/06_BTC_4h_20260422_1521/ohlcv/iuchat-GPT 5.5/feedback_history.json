@@ -1,0 +1,31 @@
+[
+  {
+    "attempt": 1,
+    "response": "## Thought summary\n\nBTC/USDT 4h shows a clean bullish breakout structure. Price reclaimed the prior 78.3k-78.4k swing high area and closed the latest 4h candle near the high at 79,278 with elevated volume, indicating breakout participation rather than a weak grind. The sequence from the 73.7k low into 79.4k is now a higher-high continuation, and the broken 78.0k-78.5k area should act as support on a retest.\n\nThe main risk is that BTC is approaching the psychological 80k level after a strong impulse candle, so chasing full size at market has weaker R:R. I prefer a long continuation setup on a shallow pullback into the breakout zone. Entries are placed around 79,050 and 78,450. The stop is below the breakout/retest structure at 77,320; if price loses that area, the breakout likely failed. Targets are set at 80,000, 81,200, and 82,800, with breakeven after TP1.\n\n## Signal\n\n```\n/place MT\nCoin: #BTC/USDT\nLeverage: -1\nDirection: LONG\nEntry: 1) 79050 2) 78450\nTarget: 1) 80000/35% 2) 81200/35% 3) 82800/30%\nTrigger-BE-Target: 1\nMoving-Stop-Loss: 0\nSL: 77320\nAmount: 2.16%\nConfirmation: 0\nForce Open: 0\nConviction: 0.72\n```",
+    "signal": "MT\nCoin: #BTC/USDT\nLeverage: -1\nDirection: LONG\nEntry: 1) 79050 2) 78450\nTarget: 1) 80000/35% 2) 81200/35% 3) 82800/30%\nTrigger-BE-Target: 1\nMoving-Stop-Loss: 0\nSL: 77320\nAmount: 2.16%\nConfirmation: 0\nForce Open: 0\nConviction: 0.72\n```",
+    "validation": {
+      "signal": "Coin: BTC/USDT\nLeverage: 61x\nDirection: long\nEntry: [79050.0, 78450.0]\nTargets: [(80000.0, 35.0), (81200.0, 35.0), (82800.0, 30.0)]\nStop loss: 77320.0\nPosition Size: 2.16%\n",
+      "overall_score_pct": 83.3,
+      "overall_rating": "EXCELLENT",
+      "trade_direction": "LONG",
+      "stop_loss": "⚠️ STOP_LOSS: Stop loss quite tight (1.82%) - consider market volatility\n",
+      "stop_loss_score": 0.5,
+      "distance_pct": 1.82,
+      "entries": "✅ ENTRIES: Good entry spacing (max 0.8% gap)\n",
+      "entries_score": 1,
+      "max_gap_pct": 0.76,
+      "targets": "✅ TARGETS: Complete target allocation (100.0%)\n",
+      "targets_score": 1,
+      "total_allocation": 100.0,
+      "target_count": 3,
+      "progression_ok": 1,
+      "avg_entry": 78750.0,
+      "stop_loss_risk_pct": 1.82,
+      "account_risk_pct": 2.39,
+      "weighted_risk_reward": 1.76,
+      "risk_reward_analysis": "  Target 80000.0: 1.59% gain, 0.87:1 R/R (35.0% allocation)\n  Target 81200.0: 3.11% gain, 1.71:1 R/R (35.0% allocation)\n  Target 82800.0: 5.14% gain, 2.83:1 R/R (30.0% allocation)\n",
+      "recommendations": "• Signal shows good risk management and logic\n• Moderate account risk (2.4%) - acceptable for experienced traders\n"
+    },
+    "score": 83.3
+  }
+]

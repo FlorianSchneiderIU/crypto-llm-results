@@ -1,0 +1,2 @@
+/no_signal MT
+Reason: 4h trend remains conflicted after a sharp rejection from 0.15656, with price now breaking below the 23.6% fib and bearish order block support while momentum is still deteriorating, so no favorable high-winrate setup is present right here

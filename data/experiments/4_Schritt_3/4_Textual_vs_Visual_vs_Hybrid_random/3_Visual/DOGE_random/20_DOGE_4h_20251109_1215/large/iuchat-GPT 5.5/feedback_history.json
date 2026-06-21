@@ -1,0 +1,31 @@
+[
+  {
+    "attempt": 1,
+    "response": "## Thought summary\n\nDOGE/USDT 4h is showing a short-term bullish recovery structure after the recent capitulation and basing phase. On the full 4h chart, the broader market is still not in a clean macro uptrend, but the most recent leg shows a strong impulse from the 0.1515 area into 0.1830, followed by a controlled consolidation instead of a full rejection.\n\nOn the closer 4h chart, price is holding above the EMA cluster and consolidating inside a bullish flag-like range around 0.1730–0.1780. RSI has recovered from oversold and is currently holding in bullish-neutral territory around the mid/high 50s, which supports continuation as long as the flag support is not lost. MACD remains bullish with the MACD line above signal and above the zero region, although momentum has cooled slightly during consolidation. OBV also confirms accumulation, with a strong recovery from the lows and no major bearish distribution signal yet.\n\nThe trade idea is a continuation long from the current consolidation, using one main entry near current price and one DCA entry near the lower flag/support zone. The stop is placed below the recent consolidation support and below the EMA support area, invalidating the bullish flag if broken. Targets are placed at the recent swing high, then the prior liquidity/resistance zone, and finally the higher range resistance if momentum expands.\n\n## Signal\n\n```\n/place MT\nCoin: #DOGE/USDT\nLeverage: -1\nDirection: LONG\nEntry: 1) 0.1775 2) 0.1732\nTarget: 1) 0.183/35% 2) 0.1889/35% 3) 0.196/30%\nTrigger-BE-Target: 1\nMoving-Stop-Loss: 0\nSL: 0.1684\nAmount: 1.86%\nConfirmation: 0\nForce Open: 0\nConviction: 0.62\n```",
+    "signal": "MT\nCoin: #DOGE/USDT\nLeverage: -1\nDirection: LONG\nEntry: 1) 0.1775 2) 0.1732\nTarget: 1) 0.183/35% 2) 0.1889/35% 3) 0.196/30%\nTrigger-BE-Target: 1\nMoving-Stop-Loss: 0\nSL: 0.1684\nAmount: 1.86%\nConfirmation: 0\nForce Open: 0\nConviction: 0.62\n```",
+    "validation": {
+      "signal": "Coin: DOGE/USDT\nLeverage: 29x\nDirection: long\nEntry: [0.1775, 0.1732]\nTargets: [(0.183, 35.0), (0.1889, 35.0), (0.196, 30.0)]\nStop loss: 0.1684\nPosition Size: 1.86%\n",
+      "overall_score_pct": 100.0,
+      "overall_rating": "EXCELLENT",
+      "trade_direction": "LONG",
+      "stop_loss": "✅ STOP_LOSS: Stop loss distance reasonable (3.96%)\n",
+      "stop_loss_score": 1,
+      "distance_pct": 3.96,
+      "entries": "✅ ENTRIES: Good entry spacing (max 2.5% gap)\n",
+      "entries_score": 1,
+      "max_gap_pct": 2.48,
+      "targets": "✅ TARGETS: Complete target allocation (100.0%)\n",
+      "targets_score": 1,
+      "total_allocation": 100.0,
+      "target_count": 3,
+      "progression_ok": 1,
+      "avg_entry": 0.18,
+      "stop_loss_risk_pct": 3.96,
+      "account_risk_pct": 2.14,
+      "weighted_risk_reward": 1.96,
+      "risk_reward_analysis": "  Target 0.183: 4.36% gain, 1.1:1 R/R (35.0% allocation)\n  Target 0.1889: 7.73% gain, 1.95:1 R/R (35.0% allocation)\n  Target 0.196: 11.78% gain, 2.97:1 R/R (30.0% allocation)\n",
+      "recommendations": "• Signal shows good risk management and logic\n• Moderate account risk (2.1%) - acceptable for experienced traders\n"
+    },
+    "score": 100.0
+  }
+]

@@ -1,0 +1,31 @@
+[
+  {
+    "attempt": 1,
+    "response": "## Thought summary\n\nBTC/USDT is trading below the 4h SMA200, so the larger structure remains bearish despite the recent sharp recovery from 83,827 to 94,152.7. The latest rebound has stalled below the 94k swing high, with a strong rejection noted around 93,105 and price now back under the fast EMA cluster. The 4h MACD remains positive but histogram has compressed heavily from the recent peak, showing bullish momentum exhaustion and increasing risk of a bearish cross. RSI has cooled from overbought into neutral, which supports a pullback setup rather than fresh continuation long.\n\nThe current price is close to the Fib 23.6 retracement around 91,715, so shorting directly at market has worse risk/reward. The cleaner setup is to short a bounce/retest into the 92.7k-93.2k resistance area, where rejected supply and fast EMAs are likely to cap price. Invalidation is above the recent swing high at 94,152.7, with SL placed at 94,250. Targets are staged toward the Fib 23.6 support, Fib 38.2, Fib 50, and Fib 61.8 zones.\n\n## Signal\n\n/place MT\nCoin: #BTC/USDT\nLeverage: -1\nDirection: SHORT\nEntry: 1) 92700 2) 93200\nTarget: 1) 91720/30% 2) 90210/30% 3) 88990/25% 4) 87770/15%\nTrigger-BE-Target: 1\nMoving-Stop-Loss: 0\nSL: 94250\nAmount: 1.86%\nConfirmation: 0\nForce Open: 0\nConviction: 0.62",
+    "signal": "MT\nCoin: #BTC/USDT\nLeverage: -1\nDirection: SHORT\nEntry: 1) 92700 2) 93200\nTarget: 1) 91720/30% 2) 90210/30% 3) 88990/25% 4) 87770/15%\nTrigger-BE-Target: 1\nMoving-Stop-Loss: 0\nSL: 94250\nAmount: 1.86%\nConfirmation: 0\nForce Open: 0\nConviction: 0.62",
+    "validation": {
+      "signal": "Coin: BTC/USDT\nLeverage: 79x\nDirection: short\nEntry: [92700.0, 93200.0]\nTargets: [(91720.0, 30.0), (90210.0, 30.0), (88990.0, 25.0), (87770.0, 15.0)]\nStop loss: 94250.0\nPosition Size: 1.86%\n",
+      "overall_score_pct": 83.3,
+      "overall_rating": "EXCELLENT",
+      "trade_direction": "SHORT",
+      "stop_loss": "⚠️ STOP_LOSS: Stop loss quite tight (1.40%) - consider market volatility\n",
+      "stop_loss_score": 0.5,
+      "distance_pct": 1.4,
+      "entries": "✅ ENTRIES: Good entry spacing (max 0.5% gap)\n",
+      "entries_score": 1,
+      "max_gap_pct": 0.54,
+      "targets": "✅ TARGETS: Complete target allocation (100.0%)\n",
+      "targets_score": 1,
+      "total_allocation": 100.0,
+      "target_count": 4,
+      "progression_ok": 1,
+      "avg_entry": 92950.0,
+      "stop_loss_risk_pct": 1.4,
+      "account_risk_pct": 2.06,
+      "weighted_risk_reward": 2.28,
+      "risk_reward_analysis": "  Target 91720.0: 1.32% gain, 0.95:1 R/R (30.0% allocation)\n  Target 90210.0: 2.95% gain, 2.11:1 R/R (30.0% allocation)\n  Target 88990.0: 4.26% gain, 3.05:1 R/R (25.0% allocation)\n  Target 87770.0: 5.57% gain, 3.98:1 R/R (15.0% allocation)\n",
+      "recommendations": "• Signal shows good risk management and logic\n• Moderate account risk (2.1%) - acceptable for experienced traders\n"
+    },
+    "score": 83.3
+  }
+]

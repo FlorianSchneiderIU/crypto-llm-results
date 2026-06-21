@@ -1,0 +1,31 @@
+[
+  {
+    "attempt": 1,
+    "response": "## Thought summary\n\nDOGE/USDT on the 4h is trying to recover from a sharp selloff into 0.0877-0.0880 and has printed a strong reaction candle back to 0.09566, but the structure is still mixed rather than fully bullish. The latest candle closed above EMA12 and near EMA26 at 0.09388, which is a short-term improvement, and RSI6/12/24 rebounded to 65.65/56.09/51.42, showing momentum recovery from oversold conditions. MACD histogram has turned positive again after flattening, which confirms a local bullish impulse on this timeframe.\n\nHowever, trend context remains heavy. Price is still below the 4h SMA25 0.09390 only marginally reclaimed, below SMA50 0.09462 on a closing basis until the latest push, and far below SMA200 0.10009. The chart also shows repeated rejection around the 0.0965-0.0985 area and a larger resistance band extending toward 0.1008-0.1016 from the late-February breakdown zone. That means chasing a breakout here has poor R unless entry is kept close to support.\n\nSupport is clearer than resistance for a tactical long. Immediate support sits around 0.0932-0.0934, which aligns with recent 4h closes and the short EMAs. Deeper support is 0.0917-0.0918, repeatedly defended on Mar 1-2. If that breaks, downside can reopen toward 0.0908 and potentially the 0.0887 swing area, so the invalidation should sit below the defended shelf and below one ATR-adjusted noise band. ATR14 is 0.002808, so a stop under 0.0908 support at 0.08990 gives enough room while still clearly invalidating the rebound thesis.\n\nStrategy is a pullback long / mean-reversion into short-term momentum recovery, not a trend-following breakout. Best execution is to buy retrace into support rather than market-buy after expansion. First entry around 0.09440 captures a retest of reclaimed local structure; second entry around 0.09320 sits near the reclaimed EMA cluster and horizontal support. Targets should be placed into known overhead supply: 0.09680 first for quick de-risking above current local highs, 0.09840 second near resistance and prior rejection, and 0.10060 third just below the psychological/structural 0.101 zone and near SMA200. Breakeven should activate after target 1 because this is a countertrend bounce inside a broader mixed-to-bearish 4h structure.\n\nConviction is moderate, not high, because momentum improved but broader 4h trend is not cleanly reversed and resistance overhead is dense. I would size at 3% * 0.56 = 1.68%.\n\n## Signal\n\n```\n/place MT\nCoin: #DOGE/USDT\nLeverage: -1\nDirection: LONG\nEntry: 1) 0.09440 2) 0.09320\nTarget: 1) 0.09680/40% 2) 0.09840/35% 3) 0.10060/25%\nTrigger-BE-Target: 1\nMoving-Stop-Loss: 0\nSL: 0.08990\nAmount: 1.68%\nConfirmation: 0\nForce Open: 0\nConviction: 0.56\n```",
+    "signal": "MT\nCoin: #DOGE/USDT\nLeverage: -1\nDirection: LONG\nEntry: 1) 0.09440 2) 0.09320\nTarget: 1) 0.09680/40% 2) 0.09840/35% 3) 0.10060/25%\nTrigger-BE-Target: 1\nMoving-Stop-Loss: 0\nSL: 0.08990\nAmount: 1.68%\nConfirmation: 0\nForce Open: 0\nConviction: 0.56\n```",
+    "validation": {
+      "signal": "Coin: DOGE/USDT\nLeverage: 25x\nDirection: long\nEntry: [0.0944, 0.0932]\nTargets: [(0.0968, 40.0), (0.0984, 35.0), (0.1006, 25.0)]\nStop loss: 0.0899\nPosition Size: 1.68%\n",
+      "overall_score_pct": 100.0,
+      "overall_rating": "EXCELLENT",
+      "trade_direction": "LONG",
+      "stop_loss": "✅ STOP_LOSS: Stop loss distance reasonable (4.16%)\n",
+      "stop_loss_score": 1,
+      "distance_pct": 4.16,
+      "entries": "✅ ENTRIES: Good entry spacing (max 1.3% gap)\n",
+      "entries_score": 1,
+      "max_gap_pct": 1.29,
+      "targets": "✅ TARGETS: Complete target allocation (100.0%)\n",
+      "targets_score": 1,
+      "total_allocation": 100.0,
+      "target_count": 3,
+      "progression_ok": 1,
+      "avg_entry": 0.09,
+      "stop_loss_risk_pct": 4.16,
+      "account_risk_pct": 1.75,
+      "weighted_risk_reward": 1.16,
+      "risk_reward_analysis": "  Target 0.0968: 3.2% gain, 0.77:1 R/R (40.0% allocation)\n  Target 0.0984: 4.9% gain, 1.18:1 R/R (35.0% allocation)\n  Target 0.1006: 7.25% gain, 1.74:1 R/R (25.0% allocation)\n",
+      "recommendations": "• Signal shows good risk management and logic\n• Conservative account risk (1.8%) - good risk management\n"
+    },
+    "score": 100.0
+  }
+]

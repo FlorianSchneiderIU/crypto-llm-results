@@ -1,0 +1,31 @@
+[
+  {
+    "attempt": 1,
+    "response": "## Thought summary\n\nETH/USDT is pulling back after a strong 4h impulse from the 2175 area into the 2465 high. The broader 4h structure remains constructive because price is still printing higher lows versus the 2285 and 2303 demand zones, while the current market is retesting the prior consolidation/support band around 2330-2350.\n\nThe recent decline from 2465 into 2332 came on fading volume compared with the breakout candle, which suggests this is more likely a corrective pullback than a full bearish reversal. Current price is sitting directly above the 2330-2328 support pocket, with additional structure support around 2316. A long setup is therefore favored as a pullback continuation trade.\n\nThe invalidation is placed below 2303, because a clean break below that level would lose the local 4h demand zone and shift the structure bearish. Targets are placed into nearby resistance and liquidity zones: 2364, 2389, 2415 and 2448. Breakeven is triggered after TP1 because the first resistance is close and the setup should not be allowed to turn into a deeper drawdown if the bounce fails.\n\n## Signal\n\n```\n/place MT\nCoin: #ETH/USDT\nLeverage: -1\nDirection: LONG\nEntry: 1) 2339.86 2) 2328 3) 2316.5\nTarget: 1) 2364/35% 2) 2389/25% 3) 2415/25% 4) 2448/15%\nTrigger-BE-Target: 1\nMoving-Stop-Loss: 0\nSL: 2301.8\nAmount: 1.86%\nConfirmation: 0\nForce Open: 0\nConviction: 0.62\n```",
+    "signal": "MT\nCoin: #ETH/USDT\nLeverage: -1\nDirection: LONG\nEntry: 1) 2339.86 2) 2328 3) 2316.5\nTarget: 1) 2364/35% 2) 2389/25% 3) 2415/25% 4) 2448/15%\nTrigger-BE-Target: 1\nMoving-Stop-Loss: 0\nSL: 2301.8\nAmount: 1.86%\nConfirmation: 0\nForce Open: 0\nConviction: 0.62\n```",
+    "validation": {
+      "signal": "Coin: ETH/USDT\nLeverage: 103x\nDirection: long\nEntry: [2339.86, 2328.0, 2316.5]\nTargets: [(2364.0, 35.0), (2389.0, 25.0), (2415.0, 25.0), (2448.0, 15.0)]\nStop loss: 2301.8\nPosition Size: 1.86%\n",
+      "overall_score_pct": 83.3,
+      "overall_rating": "EXCELLENT",
+      "trade_direction": "LONG",
+      "stop_loss": "⚠️ STOP_LOSS: Stop loss quite tight (1.13%) - consider market volatility\n",
+      "stop_loss_score": 0.5,
+      "distance_pct": 1.13,
+      "entries": "✅ ENTRIES: Good entry spacing (max 0.5% gap)\n",
+      "entries_score": 1,
+      "max_gap_pct": 0.51,
+      "targets": "✅ TARGETS: Complete target allocation (100.0%)\n",
+      "targets_score": 1,
+      "total_allocation": 100.0,
+      "target_count": 4,
+      "progression_ok": 1,
+      "avg_entry": 2328.12,
+      "stop_loss_risk_pct": 1.13,
+      "account_risk_pct": 2.17,
+      "weighted_risk_reward": 2.56,
+      "risk_reward_analysis": "  Target 2364.0: 1.54% gain, 1.36:1 R/R (35.0% allocation)\n  Target 2389.0: 2.61% gain, 2.31:1 R/R (25.0% allocation)\n  Target 2415.0: 3.73% gain, 3.3:1 R/R (25.0% allocation)\n  Target 2448.0: 5.15% gain, 4.55:1 R/R (15.0% allocation)\n",
+      "recommendations": "• Signal shows good risk management and logic\n• Moderate account risk (2.2%) - acceptable for experienced traders\n"
+    },
+    "score": 83.3
+  }
+]

@@ -1,0 +1,31 @@
+[
+  {
+    "attempt": 1,
+    "response": "## Thought summary\n\nDOGE/USDT is trading below the 4h SMA200 and below the short-term EMA cluster, so the broader 4h context remains bearish despite the recent impulsive rally from 0.0879 to 0.11755. The latest rally topped at the 0.11755 pivot high and then produced a sharp rejection with bearish continuation candles, including the noted evening star and marubozu sequence.\n\nCurrent price is sitting near the 61.8% Fibonacci retracement at 0.099226 and just above the recent pivot low at 0.098530, so shorting directly into this support is not optimal. The cleaner setup is a bearish retest short into the prior breakdown area around 0.1014 to 0.1027, where the EMA cluster, Fib 50% level, and local lower-high structure overlap.\n\nMomentum supports this idea: 4h MACD histogram has flipped negative and continues weakening, while RSI has cooled from extreme overbought into bearish mid-range conditions. This suggests the recent upside move is losing strength and that bounces are more likely to be sold unless price reclaims the 0.1035 to 0.1040 lower-high zone.\n\nI prefer a SHORT on a bounce into resistance, with invalidation above the local pivot-high cluster. Targets are placed at the recent pivot low, the bullish OB upper reaction area, and the 78.6% Fib retracement.\n\nEntries: 0.1014 and 0.10265\nTargets: 0.09853, 0.09663, 0.09425\nStop loss: 0.10495\nConviction: 0.62\nAmount: 1.86%\n\n## Signal\n\n```\n/place MT\nCoin: #DOGE/USDT\nLeverage: -1\nDirection: SHORT\nEntry: 1) 0.1014 2) 0.10265\nTarget: 1) 0.09853/35% 2) 0.09663/35% 3) 0.09425/30%\nTrigger-BE-Target: 1\nMoving-Stop-Loss: 0\nSL: 0.10495\nAmount: 1.86%\nConfirmation: 0\nForce Open: 0\nConviction: 0.62\n```",
+    "signal": "MT\nCoin: #DOGE/USDT\nLeverage: -1\nDirection: SHORT\nEntry: 1) 0.1014 2) 0.10265\nTarget: 1) 0.09853/35% 2) 0.09663/35% 3) 0.09425/30%\nTrigger-BE-Target: 1\nMoving-Stop-Loss: 0\nSL: 0.10495\nAmount: 1.86%\nConfirmation: 0\nForce Open: 0\nConviction: 0.62\n```",
+    "validation": {
+      "signal": "Coin: DOGE/USDT\nLeverage: 39x\nDirection: short\nEntry: [0.1014, 0.10265]\nTargets: [(0.09853, 35.0), (0.09663, 35.0), (0.09425, 30.0)]\nStop loss: 0.10495\nPosition Size: 1.86%\n",
+      "overall_score_pct": 83.3,
+      "overall_rating": "EXCELLENT",
+      "trade_direction": "SHORT",
+      "stop_loss": "⚠️ STOP_LOSS: Stop loss quite tight (2.87%) - consider market volatility\n",
+      "stop_loss_score": 0.5,
+      "distance_pct": 2.87,
+      "entries": "✅ ENTRIES: Good entry spacing (max 1.2% gap)\n",
+      "entries_score": 1,
+      "max_gap_pct": 1.23,
+      "targets": "✅ TARGETS: Complete target allocation (100.0%)\n",
+      "targets_score": 1,
+      "total_allocation": 100.0,
+      "target_count": 3,
+      "progression_ok": 1,
+      "avg_entry": 0.1,
+      "stop_loss_risk_pct": 2.87,
+      "account_risk_pct": 2.08,
+      "weighted_risk_reward": 1.86,
+      "risk_reward_analysis": "  Target 0.09853: 3.43% gain, 1.19:1 R/R (35.0% allocation)\n  Target 0.09663: 5.29% gain, 1.84:1 R/R (35.0% allocation)\n  Target 0.09425: 7.62% gain, 2.66:1 R/R (30.0% allocation)\n",
+      "recommendations": "• Signal shows good risk management and logic\n• Moderate account risk (2.1%) - acceptable for experienced traders\n"
+    },
+    "score": 83.3
+  }
+]

@@ -1,0 +1,2 @@
+/no_signal MT
+Reason: 4h structure is range-bound with mixed momentum; price is sitting between support around 87700-87300 and resistance around 88900-89600, giving no clean trend-following or mean-reversion edge at current level

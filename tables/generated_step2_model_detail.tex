@@ -1,0 +1,35 @@
+\begin{table*}[!t]
+\centering
+\small
+\caption{Performance by model and input representation. Each row includes zero-PnL metric rows.}
+\label{tab:generated_step2_model_detail}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lrrrrrrr}
+\hline
+\textbf{Model} & \textbf{Detail} & \textbf{n} & \textbf{Win (\%)} & \textbf{Net trade PnL mean (\%)} & \textbf{Net account PnL sum (\%)} & \textbf{PF} & \textbf{Zero PnL} \\
+\hline
+Claude Opus 4.7 & large & 99 & 51.5 & 7.76 & 12.19 & 1.22 & 16 \\
+Claude Opus 4.7 & ohlcv & 99 & 46.5 & -3.23 & -2.94 & 0.95 & 23 \\
+Claude Opus 4.7 & small & 100 & 48.0 & 12.54 & 21.58 & 1.37 & 21 \\
+Claude Opus 4.8 & large & 99 & 59.6 & 14.34 & 23.23 & 1.57 & 19 \\
+Claude Opus 4.8 & ohlcv & 98 & 55.1 & -1.61 & -5.20 & 0.91 & 15 \\
+Claude Opus 4.8 & small & 99 & 50.5 & -2.57 & -3.92 & 0.93 & 20 \\
+GPT-5.4 & large & 45 & 44.4 & -6.66 & -7.81 & 0.76 & 10 \\
+GPT-5.4 & ohlcv & 56 & 60.7 & 14.17 & 16.81 & 1.54 & 8 \\
+GPT-5.4 & small & 55 & 49.1 & -16.14 & -20.30 & 0.48 & 11 \\
+GPT-5.5 & large & 95 & 55.8 & 9.19 & 14.49 & 1.35 & 20 \\
+GPT-5.5 & ohlcv & 97 & 53.6 & 0.37 & 2.79 & 1.05 & 15 \\
+GPT-5.5 & small & 97 & 56.7 & 8.55 & 15.06 & 1.28 & 15 \\
+Gemini 3.1 Pro & large & 100 & 61.0 & 4.98 & 13.21 & 1.15 & 5 \\
+Gemini 3.1 Pro & ohlcv & 100 & 47.0 & -19.68 & -43.71 & 0.66 & 4 \\
+Gemini 3.1 Pro & small & 100 & 56.0 & -3.41 & -11.66 & 0.88 & 7 \\
+Mistral Medium & large & 95 & 53.7 & 1.29 & 3.55 & 1.04 & 4 \\
+Mistral Medium & ohlcv & 94 & 47.9 & -4.24 & -11.57 & 0.87 & 2 \\
+Mistral Medium & small & 99 & 42.4 & -3.58 & -9.76 & 0.92 & 2 \\
+Qwen 3.5 & large & 91 & 50.5 & -6.94 & -12.61 & 0.85 & 5 \\
+Qwen 3.5 & ohlcv & 93 & 57.0 & 11.55 & 19.49 & 1.23 & 1 \\
+Qwen 3.5 & small & 89 & 57.3 & 2.79 & 2.27 & 1.03 & 1 \\
+\hline
+\end{tabular}
+\end{adjustbox}
+\end{table*}

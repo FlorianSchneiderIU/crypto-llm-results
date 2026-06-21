@@ -1,0 +1,20 @@
+\begin{table}[tb]
+\centering
+\small
+\caption{GPT-5.5 performance by input representation and model-specific cutoff group. This table is not pooled across models.}
+\label{tab:generated_step2_detail_cutoff_gpt55}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lrrrrr}
+\hline
+\textbf{Cutoff group} & \textbf{Detail} & \textbf{n} & \textbf{Win (\%)} & \textbf{Net trade PnL mean (\%)} & \textbf{Net account PnL sum (\%)} \\
+\hline
+Post-cutoff & large & 80 & 53.8 & 7.19 & 9.41 \\
+Post-cutoff & ohlcv & 80 & 56.2 & 0.74 & 3.53 \\
+Post-cutoff & small & 81 & 58.0 & 12.02 & 17.87 \\
+Pre-cutoff & large & 15 & 66.7 & 19.90 & 5.08 \\
+Pre-cutoff & ohlcv & 17 & 41.2 & -1.37 & -0.74 \\
+Pre-cutoff & small & 16 & 50.0 & -9.02 & -2.81 \\
+\hline
+\end{tabular}
+\end{adjustbox}
+\end{table}

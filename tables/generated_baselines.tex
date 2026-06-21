@@ -1,0 +1,19 @@
+\begin{table*}[!t]
+\centering
+\small
+\caption{Deterministic non-LLM bracket baselines on the 100-case random benchmark, evaluated through the same execution-cost-aware backtester (KuCoin maker/taker fees and historical funding). Each baseline opens a 50x market position with a 2\% stop, 1R/2R/3R targets, 1.8\% account allocation, break-even after target~1, and a 24-hour horizon close. These are scale references, not optimized strategies.}
+\label{tab:generated_baselines}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lrrrrrr}
+\hline
+\textbf{Baseline} & \textbf{n} & \textbf{Win (\%)} & \textbf{Net trade PnL mean (\%)} & \textbf{Net account PnL sum (\%)} & \textbf{PF} & \textbf{Zero PnL} \\
+\hline
+always long & 99 & 47.5 & -5.11 & -9.10 & 0.89 & 0 \\
+always short & 99 & 49.5 & 6.32 & 11.27 & 1.14 & 0 \\
+random & 99 & 44.4 & -8.69 & -15.48 & 0.83 & 0 \\
+trend following & 100 & 46.0 & -5.92 & -10.65 & 0.88 & 0 \\
+mean reversion & 98 & 51.0 & 7.26 & 12.81 & 1.17 & 0 \\
+\hline
+\end{tabular}
+\end{adjustbox}
+\end{table*}

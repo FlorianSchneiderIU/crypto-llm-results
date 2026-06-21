@@ -1,0 +1,2 @@
+/no_signal MT
+Reason: 4h structure remains bearish with lower highs/lower lows, price is trapped mid-range between 1.89 support and 1.96-2.00 resistance, so risk-reward is unfavorable without a clean breakout or retest setup
